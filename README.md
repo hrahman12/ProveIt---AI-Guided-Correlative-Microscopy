@@ -39,7 +39,7 @@ That makes the instrument a **classical error-correcting code**. Two things foll
 | What | Lean-certified speed-up | "Same result" means |
 |---|:---:|---|
 | **Brass EDS: composition of each phase** | **100×** | Equal to the full-dwell value within 2σ, and the two phases resolved by ≥ 5σ |
-| **Brass EDS: which phase is where** | **100×** | Fewer wrong-phase pixels than two standard full-dwell maps disagree on |
+| **Brass EDS: which phase is where** | **100×** | Fewer wrong-phase pixels than two standard half-dwell maps disagree on |
 | **Brass AFM: depth of the pit** | **30×** (20× without the BSD decoder) | Error vs the full scan below the full scan's own trace/retrace disagreement (12 nm) |
 | **Task 3: the official request, answered** | **10×** | The 5 recommended AFM roughness sites match the full measurements' answer at least as well as the full scan's own retrace does |
 | Brass AFM: roughness of 2 µm tiles, the 5 roughest tiles | 5× | Same tolerance, tile by tile |
@@ -74,8 +74,8 @@ The certified speed-up is the largest R for which **every** tested R′ ≤ R pa
   - It runs on **THRML**, Extropic's p-bit block-Gibbs simulator: same map on 99.7% of pixels, same energy within 0.005% ([check](results/thrml_check.json)).
 - **At 30× less dwell:**
   - Zn fraction 0.3367 ± 0.0021 (α) and 0.4008 ± 0.0025 (β), vs 0.3378 and 0.4007 at full dwell.
-  - 94% of pixels match the full-dwell map, and the differences sit at the phase boundaries.
-- **Self-check:** splitting its own counts into two copies flags **98.9% of the decoder's mistakes**. Silent errors are 0.07% of pixels.
+  - 94% of pixels match the full-dwell map, and most of the differences sit at the phase boundaries.
+- **Self-check:** splitting its own counts into two copies flags 57% of the pixels, and those contain **98.9% of the decoder's mistakes**. Silent errors are 0.07% of pixels.
 - **Detect, then repeat:** re-measuring only the least reliable 20% of pixels brings the map to 97% agreement at ~8–12× less total time.
 
 ## 🗺️ Task 3: the official request, answered from a faster survey
@@ -110,8 +110,8 @@ Lean certifies the plan up to **10×** ([results](results/task3_request.json)). 
 **Results:**
 - 30× fewer lines is 33 s instead of 16.7 min.
 - The pit's depth stays inside the instrument's own spread: 10 nm error vs 12 nm.
-- Interpolation alone breaks down: 22 nm error at 30×, 41 nm at 50× (decoder: 17 nm).
-- **Reservoir computing, honestly:** on these surfaces, scan-order memory adds nothing measurable over the physics stage (±0.1 nm, with the memoryless readout as the ablation). The redundancy in the instrument does the work, not the reservoir.
+- Interpolation alone breaks down: 22 nm error at 30×, 41 nm at 50× (decoder: 16 nm).
+- **Reservoir computing, honestly:** on these surfaces, scan-order memory adds nothing measurable over the physics stage (±0.1 nm in height per pixel, with the memoryless readout as the ablation). The redundancy in the instrument does the work, not the reservoir.
 
 ## 🧾 Errors in the package itself
 
@@ -132,16 +132,16 @@ Each of these was found by comparing two copies of the same information. None us
 **The ledger** ([results/ledger.json](results/ledger.json)):
 - All **333 of 333 files** (2.1 GB) are read, including the six native `.fsexp` HDF5 files.
 - 65 SHA-256 sums verified.
-- 17 exports byte-identical to the native datasets they cite.
+- 17 exports identical, value for value, to the native datasets they cite.
 - 3 summed spectra identical to their cubes.
 
 ## 🔁 Transfer (task 4)
 
 The same decoders, unchanged:
-- **Polymer FIRE topography:** the BSD physics cuts the height error by 20–35% at 10–30× (e.g. soft-domain height 8.2 vs 11.5 nm at 30×). The bar is a 0.85 nm trace/retrace repeatability, though, so only 2× is certified.
+- **Polymer FIRE topography:** the BSD physics cuts the soft-domain height error by 20–30% at 10–30× (8.2 vs 11.5 nm at 30×). The bar is a 0.85 nm trace/retrace repeatability, though, so only 2× is certified.
 - **Nb₃Sn wire EDS ring scans** (no BSD):
   - The Sn/Nb ratio inside the sub-elements holds to 5× (0.204 vs 0.203).
-  - Counting sub-elements fails beyond 5×, because pooling erases the ~1 µm Cu walls between them.
+  - Counting sub-elements does not transfer: it is already off at 5× (67 vs 58) and collapses at 10×, because pooling erases the ~1 µm Cu walls between them.
   - The speed-up a sample allows depends on how much of its information the fast channels carry.
 
 ## 🧮 What Lean proves
