@@ -157,11 +157,11 @@ def fig_certs():
     fig, ax = plt.subplots(figsize=(13, 0.42 * len(items) + 1.6))
     import re
     def nice(k):
-        k = re.sub(r" \(x1e-4\)|, ratio x1e3| x1e-4| x1e3|, nm x100|, nm x10| nm x10|, rel\. error|, % missed", "", k)
+        k = re.sub(r" \(x1e-4\)|, ratio x1e3| x1e-4| x1e3|, nm x100|, nm x10| nm x10|, rel\. error|, % of the full answer missed|, % missed", "", k)
         return k.replace("RMSE", "RMSE").replace("per-phase Zn fractions, resolved (5 sigma) and equal to full dwell (2 sigma)", "per-phase composition (resolved, equal within 2σ)")
     names = [nice(k) for k, _ in items]
     vals = [v for _, v in items]
-    cols = [ORANGE if "EDS" in k else (TEAL if "polymer" in k else PINK) for k, _ in items]
+    cols = [ORANGE if "EDS" in k else (TEAL if "polymer" in k else ("#B48CFF" if "task 3" in k else PINK)) for k, _ in items]
     y = np.arange(len(items))[::-1]
     ax.barh(y, vals, color=cols, height=0.62)
     for yi, v in zip(y, vals):

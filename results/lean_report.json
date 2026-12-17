@@ -350,6 +350,7 @@
   "brass EDS: per-phase Zn fractions, resolved (5 sigma) and equal to full dwell (2 sigma), ratio x1e3": 100,
   "brass EDS: pixel-exact phase map vs smoothed full dwell (x1e-4)": 1,
   "brass EDS: wrong-phase pixels vs default per-pixel processing (x1e-4)": 100,
+  "brass task 3 (Cu-rich + relief): top-5 measurement plan, % of the full answer missed": 10,
   "polymer FIRE topography (decoder): height per pixel, RMSE nm x10": 1,
   "polymer FIRE topography (decoder): soft-domain height, nm x100": 2,
   "polymer FIRE topography (lines only): height per pixel, RMSE nm x10": 2,
@@ -994,6 +995,41 @@
    "same": false
   },
   {
+   "quantity": "brass task 3 (Cu-rich + relief): top-5 measurement plan, % of the full answer missed",
+   "speedup": 2,
+   "err": 0,
+   "band": 20,
+   "same": true
+  },
+  {
+   "quantity": "brass task 3 (Cu-rich + relief): top-5 measurement plan, % of the full answer missed",
+   "speedup": 5,
+   "err": 0,
+   "band": 20,
+   "same": true
+  },
+  {
+   "quantity": "brass task 3 (Cu-rich + relief): top-5 measurement plan, % of the full answer missed",
+   "speedup": 10,
+   "err": 0,
+   "band": 20,
+   "same": true
+  },
+  {
+   "quantity": "brass task 3 (Cu-rich + relief): top-5 measurement plan, % of the full answer missed",
+   "speedup": 20,
+   "err": 40,
+   "band": 20,
+   "same": false
+  },
+  {
+   "quantity": "brass task 3 (Cu-rich + relief): top-5 measurement plan, % of the full answer missed",
+   "speedup": 30,
+   "err": 40,
+   "band": 20,
+   "same": false
+  },
+  {
    "quantity": "polymer FIRE topography (decoder): soft-domain height, nm x100",
    "speedup": 2,
    "err": 32,
@@ -1165,5 +1201,5 @@
  "checked_against_python_mirror": true,
  "rows": 68,
  "domains": 63,
- "certificates_n": 115
+ "certificates_n": 120
 }

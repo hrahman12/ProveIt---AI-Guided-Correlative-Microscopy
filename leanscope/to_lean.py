@@ -46,6 +46,12 @@ def certificates():
             certs.append(("brass AFM (%s): height per pixel, RMSE nm x10" % tag, R, up(a["rmse_nm"], 10), down(a["band_nm"], 10)))
             certs.append(("brass AFM (%s): roughness Sq of 2 um tiles, rel. error x1e3" % tag, R, up(a["tile_rq_rel"], 1e3), down(afm["band_tile_rq_rel"], 1e3)))
             certs.append(("brass AFM (%s): five roughest tiles, %% missed" % tag, R, up(1 - a["top5"], 100), down(1 - afm["band_top5"], 100)))
+    t3 = RES / "task3_request.json"
+    if t3.exists():
+        T = json.load(open(t3))
+        for R, a in T["by_speedup"].items():
+            certs.append(("brass task 3 (Cu-rich + relief): top-5 measurement plan, % of the full answer missed", int(R),
+                          up(1 - a["overlap_with_full"], 100), down(1 - a["overlap_replica_vs_full"], 100)))
     pol = RES / "afm_acceleration_polymer.json"
     if pol.exists():
         P = json.load(open(pol))

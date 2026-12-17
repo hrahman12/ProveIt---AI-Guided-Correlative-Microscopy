@@ -15,6 +15,7 @@ python3 experiments/run_eds_harq.py             # detect, then repeat
 python3 experiments/run_afm_brass.py            # AFM: 1/R lines, decoded, scored on withheld lines
 python3 experiments/run_afm_polymer.py          # transfer to the polymer
 python3 experiments/run_eds_wire.py             # transfer to the wire
+python3 experiments/run_task3.py               # the official task-3 request, answered from a faster survey
 python3 experiments/run_syndrome.py             # does the BSD parity syndrome find the decoder's errors?
 python3 -m leanscope.to_lean                    # Lean decides verdicts and speed-ups; checked against a Python mirror
 python3 experiments/make_maps.py && python3 experiments/make_figures.py

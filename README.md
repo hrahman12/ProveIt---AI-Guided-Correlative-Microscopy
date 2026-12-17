@@ -41,6 +41,7 @@ That makes the instrument a **classical error-correcting code**. Two things foll
 | **Brass EDS: composition of each phase** | **100×** | Equal to the full-dwell value within 2σ, and the two phases resolved by ≥ 5σ |
 | **Brass EDS: which phase is where** | **100×** | Fewer wrong-phase pixels than two standard full-dwell maps disagree on |
 | **Brass AFM: depth of the pit** | **30×** (20× without the BSD decoder) | Error vs the full scan below the full scan's own trace/retrace disagreement (12 nm) |
+| **Task 3: the official request, answered** | **10×** | The 5 recommended AFM roughness sites match the full measurements' answer at least as well as the full scan's own retrace does |
 | Brass AFM: roughness of 2 µm tiles, the 5 roughest tiles | 5× | Same tolerance, tile by tile |
 | Pixel-exact images (EDS map, AFM height) | 1–2× | No free lunch, and we say so |
 | Polymer FIRE topography (transfer) | 2× | Its 1 µm domains and a very repeatable FIRE scan set a tight bar |
@@ -76,6 +77,24 @@ The certified speed-up is the largest R for which **every** tested R′ ≤ R pa
   - 94% of pixels match the full-dwell map, and the differences sit at the phase boundaries.
 - **Self-check:** splitting its own counts into two copies flags **98.9% of the decoder's mistakes**. Silent errors are 0.07% of pixels.
 - **Detect, then repeat:** re-measuring only the least reliable 20% of pixels brings the map to 97% agreement at ~8–12× less total time.
+
+## 🗺️ Task 3: the official request, answered from a faster survey
+
+The request is read straight from the package's `Challenge_Summary.md`: *"Find Cu-rich regions with notable surface relief and recommend where to measure roughness."*
+
+How the survey answers it:
+- It parses the request into three parts: Cu-rich (the α phase), surface relief, and an AFM roughness measurement.
+- At speed-up R, the survey has the EDS phase map decoded from 1/R of the dwell and the surface decoded from 1 AFM line in R.
+- It ranks the Cu-rich 2 µm tiles by predicted roughness and recommends the top five for AFM.
+
+How it scores:
+
+| Survey speed-up | Same 5 sites as the full measurements | Full scan's own retrace | Roughness rank correlation |
+|:---:|:---:|:---:|:---:|
+| 2× – 10× | **5 / 5** | 4 / 5 | 0.94 – 0.99 |
+| 20× – 30× | 3 / 5 | 4 / 5 | 0.86 – 0.93 |
+
+Lean certifies the plan up to **10×** ([results](results/task3_request.json)). At 10× that is 100 s of AFM instead of 16.7 min, plus a tenth of the EDS dwell.
 
 ## 🔬 AFM at 1 line in 30 (brass)
 
@@ -143,7 +162,7 @@ The kernel lives in [`lean/ProveIt/`](lean/ProveIt), Lean 4 core only, no Mathli
 **Speed-ups:**
 - `same_sound`, `certifiedFrom_sound`: a certified speed-up is always backed by passing certificates.
 
-`python -m leanscope.to_lean` writes the measured evidence as Lean data, has Lean decide all 68 verdicts, 63 polymer-domain calls and 115 speed-up certificates, and checks every decision against an independent Python mirror. It **fails closed** on any disagreement.
+`python -m leanscope.to_lean` writes the measured evidence as Lean data, has Lean decide all 68 verdicts, 63 polymer-domain calls and 120 speed-up certificates, and checks every decision against an independent Python mirror. It **fails closed** on any disagreement.
 
 ## 🚀 Run it
 

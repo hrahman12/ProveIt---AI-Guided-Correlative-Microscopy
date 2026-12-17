@@ -1,0 +1,305 @@
+{
+ "request": "Find Cu-rich regions with notable surface relief and recommend where to measure roughness",
+ "intent": {
+  "composition": "Cu-rich (alpha phase)",
+  "property": "surface relief",
+  "measure": "AFM roughness"
+ },
+ "by_speedup": {
+  "2": {
+   "speedup": 2,
+   "tiles_scored": 110,
+   "cu_rich_tile_agreement": 0.9818181818181818,
+   "recommended": [
+    {
+     "tile_um": [
+      12.1,
+      2.0
+     ],
+     "cu_rich_fraction": 0.82,
+     "predicted_sq_nm": 66.0,
+     "full_scan_sq_nm": 65.8
+    },
+    {
+     "tile_um": [
+      14.1,
+      0.0
+     ],
+     "cu_rich_fraction": 0.95,
+     "predicted_sq_nm": 64.4,
+     "full_scan_sq_nm": 64.5
+    },
+    {
+     "tile_um": [
+      10.1,
+      4.0
+     ],
+     "cu_rich_fraction": 0.77,
+     "predicted_sq_nm": 43.9,
+     "full_scan_sq_nm": 43.3
+    },
+    {
+     "tile_um": [
+      12.1,
+      0.0
+     ],
+     "cu_rich_fraction": 1.0,
+     "predicted_sq_nm": 25.2,
+     "full_scan_sq_nm": 25.3
+    },
+    {
+     "tile_um": [
+      10.1,
+      2.0
+     ],
+     "cu_rich_fraction": 1.0,
+     "predicted_sq_nm": 16.3,
+     "full_scan_sq_nm": 16.2
+    }
+   ],
+   "overlap_with_full": 1.0,
+   "overlap_replica_vs_full": 0.8,
+   "spearman_sq": 0.9928701063002334,
+   "spearman_sq_replica": 0.9840549649987037,
+   "afm_seconds": 500.0,
+   "afm_full_seconds": 1000.0,
+   "eds_dwell_fraction": 0.5
+  },
+  "5": {
+   "speedup": 5,
+   "tiles_scored": 110,
+   "cu_rich_tile_agreement": 0.9636363636363636,
+   "recommended": [
+    {
+     "tile_um": [
+      12.1,
+      2.0
+     ],
+     "cu_rich_fraction": 0.76,
+     "predicted_sq_nm": 66.7,
+     "full_scan_sq_nm": 65.8
+    },
+    {
+     "tile_um": [
+      14.1,
+      0.0
+     ],
+     "cu_rich_fraction": 1.0,
+     "predicted_sq_nm": 65.3,
+     "full_scan_sq_nm": 64.5
+    },
+    {
+     "tile_um": [
+      10.1,
+      4.0
+     ],
+     "cu_rich_fraction": 0.64,
+     "predicted_sq_nm": 43.3,
+     "full_scan_sq_nm": 43.3
+    },
+    {
+     "tile_um": [
+      12.1,
+      0.0
+     ],
+     "cu_rich_fraction": 1.0,
+     "predicted_sq_nm": 25.9,
+     "full_scan_sq_nm": 25.3
+    },
+    {
+     "tile_um": [
+      10.1,
+      2.0
+     ],
+     "cu_rich_fraction": 1.0,
+     "predicted_sq_nm": 16.6,
+     "full_scan_sq_nm": 16.2
+    }
+   ],
+   "overlap_with_full": 1.0,
+   "overlap_replica_vs_full": 0.8,
+   "spearman_sq": 0.9858050298159192,
+   "spearman_sq_replica": 0.9840549649987037,
+   "afm_seconds": 200.0,
+   "afm_full_seconds": 1000.0,
+   "eds_dwell_fraction": 0.2
+  },
+  "10": {
+   "speedup": 10,
+   "tiles_scored": 110,
+   "cu_rich_tile_agreement": 0.9545454545454546,
+   "recommended": [
+    {
+     "tile_um": [
+      12.1,
+      2.0
+     ],
+     "cu_rich_fraction": 0.91,
+     "predicted_sq_nm": 65.1,
+     "full_scan_sq_nm": 65.8
+    },
+    {
+     "tile_um": [
+      14.1,
+      0.0
+     ],
+     "cu_rich_fraction": 0.99,
+     "predicted_sq_nm": 63.3,
+     "full_scan_sq_nm": 64.5
+    },
+    {
+     "tile_um": [
+      10.1,
+      4.0
+     ],
+     "cu_rich_fraction": 0.67,
+     "predicted_sq_nm": 43.9,
+     "full_scan_sq_nm": 43.3
+    },
+    {
+     "tile_um": [
+      12.1,
+      0.0
+     ],
+     "cu_rich_fraction": 1.0,
+     "predicted_sq_nm": 24.8,
+     "full_scan_sq_nm": 25.3
+    },
+    {
+     "tile_um": [
+      10.1,
+      2.0
+     ],
+     "cu_rich_fraction": 1.0,
+     "predicted_sq_nm": 17.8,
+     "full_scan_sq_nm": 16.2
+    }
+   ],
+   "overlap_with_full": 1.0,
+   "overlap_replica_vs_full": 0.8,
+   "spearman_sq": 0.9407570650764843,
+   "spearman_sq_replica": 0.9846383199377755,
+   "afm_seconds": 100.0,
+   "afm_full_seconds": 1000.0,
+   "eds_dwell_fraction": 0.1
+  },
+  "20": {
+   "speedup": 20,
+   "tiles_scored": 110,
+   "cu_rich_tile_agreement": 0.9,
+   "recommended": [
+    {
+     "tile_um": [
+      14.1,
+      0.0
+     ],
+     "cu_rich_fraction": 0.92,
+     "predicted_sq_nm": 66.4,
+     "full_scan_sq_nm": 64.5
+    },
+    {
+     "tile_um": [
+      12.1,
+      0.0
+     ],
+     "cu_rich_fraction": 1.0,
+     "predicted_sq_nm": 29.1,
+     "full_scan_sq_nm": 25.3
+    },
+    {
+     "tile_um": [
+      10.1,
+      2.0
+     ],
+     "cu_rich_fraction": 0.9,
+     "predicted_sq_nm": 16.2,
+     "full_scan_sq_nm": 16.2
+    },
+    {
+     "tile_um": [
+      10.1,
+      0.0
+     ],
+     "cu_rich_fraction": 1.0,
+     "predicted_sq_nm": 16.2,
+     "full_scan_sq_nm": 15.4
+    },
+    {
+     "tile_um": [
+      4.0,
+      14.1
+     ],
+     "cu_rich_fraction": 1.0,
+     "predicted_sq_nm": 13.1,
+     "full_scan_sq_nm": 12.6
+    }
+   ],
+   "overlap_with_full": 0.6,
+   "overlap_replica_vs_full": 0.8,
+   "spearman_sq": 0.9287581900396814,
+   "spearman_sq_replica": 0.9831431295948815,
+   "afm_seconds": 50.0,
+   "afm_full_seconds": 1000.0,
+   "eds_dwell_fraction": 0.05
+  },
+  "30": {
+   "speedup": 30,
+   "tiles_scored": 110,
+   "cu_rich_tile_agreement": 0.8818181818181818,
+   "recommended": [
+    {
+     "tile_um": [
+      14.1,
+      0.0
+     ],
+     "cu_rich_fraction": 0.8,
+     "predicted_sq_nm": 64.5,
+     "full_scan_sq_nm": 64.5
+    },
+    {
+     "tile_um": [
+      12.1,
+      0.0
+     ],
+     "cu_rich_fraction": 1.0,
+     "predicted_sq_nm": 27.2,
+     "full_scan_sq_nm": 25.3
+    },
+    {
+     "tile_um": [
+      10.1,
+      0.0
+     ],
+     "cu_rich_fraction": 1.0,
+     "predicted_sq_nm": 17.5,
+     "full_scan_sq_nm": 15.4
+    },
+    {
+     "tile_um": [
+      10.1,
+      2.0
+     ],
+     "cu_rich_fraction": 0.9,
+     "predicted_sq_nm": 17.0,
+     "full_scan_sq_nm": 16.2
+    },
+    {
+     "tile_um": [
+      4.0,
+      14.1
+     ],
+     "cu_rich_fraction": 1.0,
+     "predicted_sq_nm": 13.2,
+     "full_scan_sq_nm": 12.6
+    }
+   ],
+   "overlap_with_full": 0.6,
+   "overlap_replica_vs_full": 0.8,
+   "spearman_sq": 0.8600387584976469,
+   "spearman_sq_replica": 0.9831431295948815,
+   "afm_seconds": 34.0,
+   "afm_full_seconds": 1000.0,
+   "eds_dwell_fraction": 0.03333333333333333
+  }
+ }
+}
