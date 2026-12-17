@@ -1,0 +1,1169 @@
+{
+ "verdicts": {
+  "brass-inclusion-1": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "brass-phases": {
+   "verdict": "composition",
+   "next": "none"
+  },
+  "brass-scratches": {
+   "verdict": "relief (composition untestable)",
+   "next": "none"
+  },
+  "polymer-domain-1": {
+   "verdict": "ambiguous",
+   "next": "AFM"
+  },
+  "polymer-domain-2": {
+   "verdict": "composition",
+   "next": "none"
+  },
+  "polymer-domain-3": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-4": {
+   "verdict": "composition",
+   "next": "none"
+  },
+  "polymer-domain-5": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-6": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-7": {
+   "verdict": "composition",
+   "next": "none"
+  },
+  "polymer-domain-8": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-9": {
+   "verdict": "composition",
+   "next": "none"
+  },
+  "polymer-domain-10": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-11": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-12": {
+   "verdict": "composition",
+   "next": "none"
+  },
+  "polymer-domain-13": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-14": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-15": {
+   "verdict": "composition",
+   "next": "none"
+  },
+  "polymer-domain-16": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-17": {
+   "verdict": "composition",
+   "next": "none"
+  },
+  "polymer-domain-18": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-19": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-20": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-21": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-22": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-23": {
+   "verdict": "composition",
+   "next": "none"
+  },
+  "polymer-domain-24": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-25": {
+   "verdict": "composition",
+   "next": "none"
+  },
+  "polymer-domain-26": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-27": {
+   "verdict": "ambiguous",
+   "next": "AFM"
+  },
+  "polymer-domain-28": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-29": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-30": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-31": {
+   "verdict": "ambiguous",
+   "next": "AFM"
+  },
+  "polymer-domain-32": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-33": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-34": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-35": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-36": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-37": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-38": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-39": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-40": {
+   "verdict": "ambiguous",
+   "next": "EDS"
+  },
+  "polymer-domain-41": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-42": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-43": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-44": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-45": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-46": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-47": {
+   "verdict": "ambiguous",
+   "next": "EDS"
+  },
+  "polymer-domain-48": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-49": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-50": {
+   "verdict": "relief",
+   "next": "none"
+  },
+  "polymer-domain-51": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-52": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-53": {
+   "verdict": "ambiguous",
+   "next": "EDS"
+  },
+  "polymer-domain-54": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-55": {
+   "verdict": "relief",
+   "next": "none"
+  },
+  "polymer-domain-56": {
+   "verdict": "ambiguous",
+   "next": "EDS"
+  },
+  "polymer-domain-57": {
+   "verdict": "ambiguous",
+   "next": "EDS"
+  },
+  "polymer-domain-58": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-59": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "polymer-domain-60": {
+   "verdict": "relief",
+   "next": "none"
+  },
+  "polymer-domain-61": {
+   "verdict": "ambiguous",
+   "next": "EDS"
+  },
+  "polymer-domain-62": {
+   "verdict": "relief",
+   "next": "none"
+  },
+  "polymer-domain-63": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "wire-filaments-vs-matrix": {
+   "verdict": "both",
+   "next": "none"
+  },
+  "wire-bridging": {
+   "verdict": "composition (relief untestable)",
+   "next": "none"
+  }
+ },
+ "polymer": {
+  "polymer-domain-1": "LDPE-like",
+  "polymer-domain-2": "LDPE-like",
+  "polymer-domain-3": "LDPE-like",
+  "polymer-domain-4": "LDPE-like",
+  "polymer-domain-5": "LDPE-like",
+  "polymer-domain-6": "LDPE-like",
+  "polymer-domain-7": "LDPE-like",
+  "polymer-domain-8": "LDPE-like",
+  "polymer-domain-9": "LDPE-like",
+  "polymer-domain-10": "LDPE-like",
+  "polymer-domain-11": "LDPE-like",
+  "polymer-domain-12": "LDPE-like",
+  "polymer-domain-13": "LDPE-like",
+  "polymer-domain-14": "LDPE-like",
+  "polymer-domain-15": "LDPE-like",
+  "polymer-domain-16": "LDPE-like",
+  "polymer-domain-17": "LDPE-like",
+  "polymer-domain-18": "LDPE-like",
+  "polymer-domain-19": "LDPE-like",
+  "polymer-domain-20": "LDPE-like",
+  "polymer-domain-21": "LDPE-like",
+  "polymer-domain-22": "LDPE-like",
+  "polymer-domain-23": "LDPE-like",
+  "polymer-domain-24": "LDPE-like",
+  "polymer-domain-25": "LDPE-like",
+  "polymer-domain-26": "LDPE-like",
+  "polymer-domain-27": "LDPE-like",
+  "polymer-domain-28": "LDPE-like",
+  "polymer-domain-29": "LDPE-like",
+  "polymer-domain-30": "LDPE-like",
+  "polymer-domain-31": "conflict",
+  "polymer-domain-32": "LDPE-like",
+  "polymer-domain-33": "LDPE-like",
+  "polymer-domain-34": "LDPE-like",
+  "polymer-domain-35": "LDPE-like",
+  "polymer-domain-36": "LDPE-like",
+  "polymer-domain-37": "LDPE-like",
+  "polymer-domain-38": "LDPE-like",
+  "polymer-domain-39": "LDPE-like",
+  "polymer-domain-40": "conflict",
+  "polymer-domain-41": "LDPE-like",
+  "polymer-domain-42": "LDPE-like",
+  "polymer-domain-43": "LDPE-like",
+  "polymer-domain-44": "LDPE-like",
+  "polymer-domain-45": "LDPE-like",
+  "polymer-domain-46": "LDPE-like",
+  "polymer-domain-47": "conflict",
+  "polymer-domain-48": "LDPE-like",
+  "polymer-domain-49": "LDPE-like",
+  "polymer-domain-50": "conflict",
+  "polymer-domain-51": "LDPE-like",
+  "polymer-domain-52": "LDPE-like",
+  "polymer-domain-53": "conflict",
+  "polymer-domain-54": "LDPE-like",
+  "polymer-domain-55": "conflict",
+  "polymer-domain-56": "conflict",
+  "polymer-domain-57": "conflict",
+  "polymer-domain-58": "LDPE-like",
+  "polymer-domain-59": "LDPE-like",
+  "polymer-domain-60": "conflict",
+  "polymer-domain-61": "conflict",
+  "polymer-domain-62": "conflict",
+  "polymer-domain-63": "LDPE-like"
+ },
+ "certified": {
+  "brass AFM (decoder): five roughest tiles, % missed": 5,
+  "brass AFM (decoder): height per pixel, RMSE nm x10": 1,
+  "brass AFM (decoder): pit depth, nm x10": 30,
+  "brass AFM (decoder): roughness Sq of 2 um tiles, rel. error x1e3": 5,
+  "brass AFM (lines only): five roughest tiles, % missed": 5,
+  "brass AFM (lines only): height per pixel, RMSE nm x10": 2,
+  "brass AFM (lines only): pit depth, nm x10": 20,
+  "brass AFM (lines only): roughness Sq of 2 um tiles, rel. error x1e3": 5,
+  "brass EDS: per-phase Zn fractions, resolved (5 sigma) and equal to full dwell (2 sigma), ratio x1e3": 100,
+  "brass EDS: pixel-exact phase map vs smoothed full dwell (x1e-4)": 1,
+  "brass EDS: wrong-phase pixels vs default per-pixel processing (x1e-4)": 100,
+  "polymer FIRE topography (decoder): height per pixel, RMSE nm x10": 1,
+  "polymer FIRE topography (decoder): soft-domain height, nm x100": 2,
+  "polymer FIRE topography (lines only): height per pixel, RMSE nm x10": 2,
+  "polymer FIRE topography (lines only): soft-domain height, nm x100": 2
+ },
+ "certificates": [
+  {
+   "quantity": "brass EDS: per-phase Zn fractions, resolved (5 sigma) and equal to full dwell (2 sigma), ratio x1e3",
+   "speedup": 2,
+   "err": 485,
+   "band": 1000,
+   "same": true
+  },
+  {
+   "quantity": "brass EDS: wrong-phase pixels vs default per-pixel processing (x1e-4)",
+   "speedup": 2,
+   "err": 30,
+   "band": 897,
+   "same": true
+  },
+  {
+   "quantity": "brass EDS: pixel-exact phase map vs smoothed full dwell (x1e-4)",
+   "speedup": 2,
+   "err": 245,
+   "band": 196,
+   "same": false
+  },
+  {
+   "quantity": "brass EDS: per-phase Zn fractions, resolved (5 sigma) and equal to full dwell (2 sigma), ratio x1e3",
+   "speedup": 3,
+   "err": 323,
+   "band": 1000,
+   "same": true
+  },
+  {
+   "quantity": "brass EDS: wrong-phase pixels vs default per-pixel processing (x1e-4)",
+   "speedup": 3,
+   "err": 22,
+   "band": 897,
+   "same": true
+  },
+  {
+   "quantity": "brass EDS: pixel-exact phase map vs smoothed full dwell (x1e-4)",
+   "speedup": 3,
+   "err": 248,
+   "band": 196,
+   "same": false
+  },
+  {
+   "quantity": "brass EDS: per-phase Zn fractions, resolved (5 sigma) and equal to full dwell (2 sigma), ratio x1e3",
+   "speedup": 5,
+   "err": 593,
+   "band": 1000,
+   "same": true
+  },
+  {
+   "quantity": "brass EDS: wrong-phase pixels vs default per-pixel processing (x1e-4)",
+   "speedup": 5,
+   "err": 40,
+   "band": 897,
+   "same": true
+  },
+  {
+   "quantity": "brass EDS: pixel-exact phase map vs smoothed full dwell (x1e-4)",
+   "speedup": 5,
+   "err": 295,
+   "band": 196,
+   "same": false
+  },
+  {
+   "quantity": "brass EDS: per-phase Zn fractions, resolved (5 sigma) and equal to full dwell (2 sigma), ratio x1e3",
+   "speedup": 10,
+   "err": 608,
+   "band": 1000,
+   "same": true
+  },
+  {
+   "quantity": "brass EDS: wrong-phase pixels vs default per-pixel processing (x1e-4)",
+   "speedup": 10,
+   "err": 73,
+   "band": 897,
+   "same": true
+  },
+  {
+   "quantity": "brass EDS: pixel-exact phase map vs smoothed full dwell (x1e-4)",
+   "speedup": 10,
+   "err": 390,
+   "band": 196,
+   "same": false
+  },
+  {
+   "quantity": "brass EDS: per-phase Zn fractions, resolved (5 sigma) and equal to full dwell (2 sigma), ratio x1e3",
+   "speedup": 20,
+   "err": 355,
+   "band": 1000,
+   "same": true
+  },
+  {
+   "quantity": "brass EDS: wrong-phase pixels vs default per-pixel processing (x1e-4)",
+   "speedup": 20,
+   "err": 135,
+   "band": 897,
+   "same": true
+  },
+  {
+   "quantity": "brass EDS: pixel-exact phase map vs smoothed full dwell (x1e-4)",
+   "speedup": 20,
+   "err": 522,
+   "band": 196,
+   "same": false
+  },
+  {
+   "quantity": "brass EDS: per-phase Zn fractions, resolved (5 sigma) and equal to full dwell (2 sigma), ratio x1e3",
+   "speedup": 30,
+   "err": 259,
+   "band": 1000,
+   "same": true
+  },
+  {
+   "quantity": "brass EDS: wrong-phase pixels vs default per-pixel processing (x1e-4)",
+   "speedup": 30,
+   "err": 188,
+   "band": 897,
+   "same": true
+  },
+  {
+   "quantity": "brass EDS: pixel-exact phase map vs smoothed full dwell (x1e-4)",
+   "speedup": 30,
+   "err": 621,
+   "band": 196,
+   "same": false
+  },
+  {
+   "quantity": "brass EDS: per-phase Zn fractions, resolved (5 sigma) and equal to full dwell (2 sigma), ratio x1e3",
+   "speedup": 50,
+   "err": 366,
+   "band": 1000,
+   "same": true
+  },
+  {
+   "quantity": "brass EDS: wrong-phase pixels vs default per-pixel processing (x1e-4)",
+   "speedup": 50,
+   "err": 319,
+   "band": 897,
+   "same": true
+  },
+  {
+   "quantity": "brass EDS: pixel-exact phase map vs smoothed full dwell (x1e-4)",
+   "speedup": 50,
+   "err": 812,
+   "band": 196,
+   "same": false
+  },
+  {
+   "quantity": "brass EDS: per-phase Zn fractions, resolved (5 sigma) and equal to full dwell (2 sigma), ratio x1e3",
+   "speedup": 100,
+   "err": 716,
+   "band": 1000,
+   "same": true
+  },
+  {
+   "quantity": "brass EDS: wrong-phase pixels vs default per-pixel processing (x1e-4)",
+   "speedup": 100,
+   "err": 624,
+   "band": 897,
+   "same": true
+  },
+  {
+   "quantity": "brass EDS: pixel-exact phase map vs smoothed full dwell (x1e-4)",
+   "speedup": 100,
+   "err": 1170,
+   "band": 196,
+   "same": false
+  },
+  {
+   "quantity": "brass EDS: per-phase Zn fractions, resolved (5 sigma) and equal to full dwell (2 sigma), ratio x1e3",
+   "speedup": 200,
+   "err": 5297,
+   "band": 1000,
+   "same": false
+  },
+  {
+   "quantity": "brass EDS: wrong-phase pixels vs default per-pixel processing (x1e-4)",
+   "speedup": 200,
+   "err": 1585,
+   "band": 897,
+   "same": false
+  },
+  {
+   "quantity": "brass EDS: pixel-exact phase map vs smoothed full dwell (x1e-4)",
+   "speedup": 200,
+   "err": 2083,
+   "band": 196,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (decoder): pit depth, nm x10",
+   "speedup": 2,
+   "err": 7,
+   "band": 123,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (decoder): height per pixel, RMSE nm x10",
+   "speedup": 2,
+   "err": 90,
+   "band": 89,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (decoder): roughness Sq of 2 um tiles, rel. error x1e3",
+   "speedup": 2,
+   "err": 11,
+   "band": 41,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (decoder): five roughest tiles, % missed",
+   "speedup": 2,
+   "err": 0,
+   "band": 0,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (decoder): pit depth, nm x10",
+   "speedup": 3,
+   "err": 3,
+   "band": 123,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (decoder): height per pixel, RMSE nm x10",
+   "speedup": 3,
+   "err": 91,
+   "band": 89,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (decoder): roughness Sq of 2 um tiles, rel. error x1e3",
+   "speedup": 3,
+   "err": 22,
+   "band": 41,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (decoder): five roughest tiles, % missed",
+   "speedup": 3,
+   "err": 0,
+   "band": 0,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (decoder): pit depth, nm x10",
+   "speedup": 5,
+   "err": 13,
+   "band": 123,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (decoder): height per pixel, RMSE nm x10",
+   "speedup": 5,
+   "err": 93,
+   "band": 89,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (decoder): roughness Sq of 2 um tiles, rel. error x1e3",
+   "speedup": 5,
+   "err": 40,
+   "band": 41,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (decoder): five roughest tiles, % missed",
+   "speedup": 5,
+   "err": 0,
+   "band": 0,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (decoder): pit depth, nm x10",
+   "speedup": 10,
+   "err": 24,
+   "band": 123,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (decoder): height per pixel, RMSE nm x10",
+   "speedup": 10,
+   "err": 99,
+   "band": 89,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (decoder): roughness Sq of 2 um tiles, rel. error x1e3",
+   "speedup": 10,
+   "err": 80,
+   "band": 41,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (decoder): five roughest tiles, % missed",
+   "speedup": 10,
+   "err": 6,
+   "band": 0,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (decoder): pit depth, nm x10",
+   "speedup": 15,
+   "err": 45,
+   "band": 123,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (decoder): height per pixel, RMSE nm x10",
+   "speedup": 15,
+   "err": 103,
+   "band": 89,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (decoder): roughness Sq of 2 um tiles, rel. error x1e3",
+   "speedup": 15,
+   "err": 109,
+   "band": 41,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (decoder): five roughest tiles, % missed",
+   "speedup": 15,
+   "err": 6,
+   "band": 0,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (decoder): pit depth, nm x10",
+   "speedup": 20,
+   "err": 50,
+   "band": 123,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (decoder): height per pixel, RMSE nm x10",
+   "speedup": 20,
+   "err": 106,
+   "band": 89,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (decoder): roughness Sq of 2 um tiles, rel. error x1e3",
+   "speedup": 20,
+   "err": 132,
+   "band": 41,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (decoder): five roughest tiles, % missed",
+   "speedup": 20,
+   "err": 4,
+   "band": 0,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (decoder): pit depth, nm x10",
+   "speedup": 30,
+   "err": 101,
+   "band": 123,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (decoder): height per pixel, RMSE nm x10",
+   "speedup": 30,
+   "err": 113,
+   "band": 89,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (decoder): roughness Sq of 2 um tiles, rel. error x1e3",
+   "speedup": 30,
+   "err": 159,
+   "band": 41,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (decoder): five roughest tiles, % missed",
+   "speedup": 30,
+   "err": 7,
+   "band": 0,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (decoder): pit depth, nm x10",
+   "speedup": 50,
+   "err": 155,
+   "band": 123,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (decoder): height per pixel, RMSE nm x10",
+   "speedup": 50,
+   "err": 128,
+   "band": 89,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (decoder): roughness Sq of 2 um tiles, rel. error x1e3",
+   "speedup": 50,
+   "err": 188,
+   "band": 41,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (decoder): five roughest tiles, % missed",
+   "speedup": 50,
+   "err": 6,
+   "band": 0,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (lines only): pit depth, nm x10",
+   "speedup": 2,
+   "err": 5,
+   "band": 123,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (lines only): height per pixel, RMSE nm x10",
+   "speedup": 2,
+   "err": 89,
+   "band": 89,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (lines only): roughness Sq of 2 um tiles, rel. error x1e3",
+   "speedup": 2,
+   "err": 12,
+   "band": 41,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (lines only): five roughest tiles, % missed",
+   "speedup": 2,
+   "err": 0,
+   "band": 0,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (lines only): pit depth, nm x10",
+   "speedup": 3,
+   "err": 6,
+   "band": 123,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (lines only): height per pixel, RMSE nm x10",
+   "speedup": 3,
+   "err": 90,
+   "band": 89,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (lines only): roughness Sq of 2 um tiles, rel. error x1e3",
+   "speedup": 3,
+   "err": 25,
+   "band": 41,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (lines only): five roughest tiles, % missed",
+   "speedup": 3,
+   "err": 0,
+   "band": 0,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (lines only): pit depth, nm x10",
+   "speedup": 5,
+   "err": 15,
+   "band": 123,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (lines only): height per pixel, RMSE nm x10",
+   "speedup": 5,
+   "err": 92,
+   "band": 89,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (lines only): roughness Sq of 2 um tiles, rel. error x1e3",
+   "speedup": 5,
+   "err": 41,
+   "band": 41,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (lines only): five roughest tiles, % missed",
+   "speedup": 5,
+   "err": 0,
+   "band": 0,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (lines only): pit depth, nm x10",
+   "speedup": 10,
+   "err": 25,
+   "band": 123,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (lines only): height per pixel, RMSE nm x10",
+   "speedup": 10,
+   "err": 96,
+   "band": 89,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (lines only): roughness Sq of 2 um tiles, rel. error x1e3",
+   "speedup": 10,
+   "err": 90,
+   "band": 41,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (lines only): five roughest tiles, % missed",
+   "speedup": 10,
+   "err": 12,
+   "band": 0,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (lines only): pit depth, nm x10",
+   "speedup": 15,
+   "err": 56,
+   "band": 123,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (lines only): height per pixel, RMSE nm x10",
+   "speedup": 15,
+   "err": 102,
+   "band": 89,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (lines only): roughness Sq of 2 um tiles, rel. error x1e3",
+   "speedup": 15,
+   "err": 124,
+   "band": 41,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (lines only): five roughest tiles, % missed",
+   "speedup": 15,
+   "err": 18,
+   "band": 0,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (lines only): pit depth, nm x10",
+   "speedup": 20,
+   "err": 106,
+   "band": 123,
+   "same": true
+  },
+  {
+   "quantity": "brass AFM (lines only): height per pixel, RMSE nm x10",
+   "speedup": 20,
+   "err": 109,
+   "band": 89,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (lines only): roughness Sq of 2 um tiles, rel. error x1e3",
+   "speedup": 20,
+   "err": 156,
+   "band": 41,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (lines only): five roughest tiles, % missed",
+   "speedup": 20,
+   "err": 18,
+   "band": 0,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (lines only): pit depth, nm x10",
+   "speedup": 30,
+   "err": 217,
+   "band": 123,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (lines only): height per pixel, RMSE nm x10",
+   "speedup": 30,
+   "err": 131,
+   "band": 89,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (lines only): roughness Sq of 2 um tiles, rel. error x1e3",
+   "speedup": 30,
+   "err": 208,
+   "band": 41,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (lines only): five roughest tiles, % missed",
+   "speedup": 30,
+   "err": 16,
+   "band": 0,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (lines only): pit depth, nm x10",
+   "speedup": 50,
+   "err": 414,
+   "band": 123,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (lines only): height per pixel, RMSE nm x10",
+   "speedup": 50,
+   "err": 183,
+   "band": 89,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (lines only): roughness Sq of 2 um tiles, rel. error x1e3",
+   "speedup": 50,
+   "err": 274,
+   "band": 41,
+   "same": false
+  },
+  {
+   "quantity": "brass AFM (lines only): five roughest tiles, % missed",
+   "speedup": 50,
+   "err": 21,
+   "band": 0,
+   "same": false
+  },
+  {
+   "quantity": "polymer FIRE topography (decoder): soft-domain height, nm x100",
+   "speedup": 2,
+   "err": 32,
+   "band": 85,
+   "same": true
+  },
+  {
+   "quantity": "polymer FIRE topography (decoder): height per pixel, RMSE nm x10",
+   "speedup": 2,
+   "err": 30,
+   "band": 29,
+   "same": false
+  },
+  {
+   "quantity": "polymer FIRE topography (decoder): soft-domain height, nm x100",
+   "speedup": 5,
+   "err": 131,
+   "band": 85,
+   "same": false
+  },
+  {
+   "quantity": "polymer FIRE topography (decoder): height per pixel, RMSE nm x10",
+   "speedup": 5,
+   "err": 43,
+   "band": 29,
+   "same": false
+  },
+  {
+   "quantity": "polymer FIRE topography (decoder): soft-domain height, nm x100",
+   "speedup": 10,
+   "err": 337,
+   "band": 85,
+   "same": false
+  },
+  {
+   "quantity": "polymer FIRE topography (decoder): height per pixel, RMSE nm x10",
+   "speedup": 10,
+   "err": 72,
+   "band": 29,
+   "same": false
+  },
+  {
+   "quantity": "polymer FIRE topography (decoder): soft-domain height, nm x100",
+   "speedup": 20,
+   "err": 595,
+   "band": 85,
+   "same": false
+  },
+  {
+   "quantity": "polymer FIRE topography (decoder): height per pixel, RMSE nm x10",
+   "speedup": 20,
+   "err": 114,
+   "band": 29,
+   "same": false
+  },
+  {
+   "quantity": "polymer FIRE topography (decoder): soft-domain height, nm x100",
+   "speedup": 30,
+   "err": 820,
+   "band": 85,
+   "same": false
+  },
+  {
+   "quantity": "polymer FIRE topography (decoder): height per pixel, RMSE nm x10",
+   "speedup": 30,
+   "err": 137,
+   "band": 29,
+   "same": false
+  },
+  {
+   "quantity": "polymer FIRE topography (decoder): soft-domain height, nm x100",
+   "speedup": 50,
+   "err": 988,
+   "band": 85,
+   "same": false
+  },
+  {
+   "quantity": "polymer FIRE topography (decoder): height per pixel, RMSE nm x10",
+   "speedup": 50,
+   "err": 153,
+   "band": 29,
+   "same": false
+  },
+  {
+   "quantity": "polymer FIRE topography (lines only): soft-domain height, nm x100",
+   "speedup": 2,
+   "err": 35,
+   "band": 85,
+   "same": true
+  },
+  {
+   "quantity": "polymer FIRE topography (lines only): height per pixel, RMSE nm x10",
+   "speedup": 2,
+   "err": 29,
+   "band": 29,
+   "same": true
+  },
+  {
+   "quantity": "polymer FIRE topography (lines only): soft-domain height, nm x100",
+   "speedup": 5,
+   "err": 151,
+   "band": 85,
+   "same": false
+  },
+  {
+   "quantity": "polymer FIRE topography (lines only): height per pixel, RMSE nm x10",
+   "speedup": 5,
+   "err": 42,
+   "band": 29,
+   "same": false
+  },
+  {
+   "quantity": "polymer FIRE topography (lines only): soft-domain height, nm x100",
+   "speedup": 10,
+   "err": 405,
+   "band": 85,
+   "same": false
+  },
+  {
+   "quantity": "polymer FIRE topography (lines only): height per pixel, RMSE nm x10",
+   "speedup": 10,
+   "err": 78,
+   "band": 29,
+   "same": false
+  },
+  {
+   "quantity": "polymer FIRE topography (lines only): soft-domain height, nm x100",
+   "speedup": 20,
+   "err": 816,
+   "band": 85,
+   "same": false
+  },
+  {
+   "quantity": "polymer FIRE topography (lines only): height per pixel, RMSE nm x10",
+   "speedup": 20,
+   "err": 140,
+   "band": 29,
+   "same": false
+  },
+  {
+   "quantity": "polymer FIRE topography (lines only): soft-domain height, nm x100",
+   "speedup": 30,
+   "err": 1153,
+   "band": 85,
+   "same": false
+  },
+  {
+   "quantity": "polymer FIRE topography (lines only): height per pixel, RMSE nm x10",
+   "speedup": 30,
+   "err": 170,
+   "band": 29,
+   "same": false
+  },
+  {
+   "quantity": "polymer FIRE topography (lines only): soft-domain height, nm x100",
+   "speedup": 50,
+   "err": 1546,
+   "band": 85,
+   "same": false
+  },
+  {
+   "quantity": "polymer FIRE topography (lines only): height per pixel, RMSE nm x10",
+   "speedup": 50,
+   "err": 197,
+   "band": 29,
+   "same": false
+  }
+ ],
+ "checked_against_python_mirror": true,
+ "rows": 68,
+ "domains": 63,
+ "certificates_n": 115
+}

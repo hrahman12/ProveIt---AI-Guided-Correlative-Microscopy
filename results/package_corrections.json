@@ -1,0 +1,76 @@
+{
+ "corrections": [
+  {
+   "sample": "brass",
+   "what": "AFM-to-SEM overlay (provided, feature-anchored)",
+   "check": "BSD slopes vs AFM slopes, SE vs AFM (two copies of the same surface)",
+   "found": "off by -0.78 um (y), +2.29 um (x)",
+   "effect": "shape-from-shading height vs AFM: r = 0.20 with the provided overlay, 0.92 after correction"
+  },
+  {
+   "sample": "brass",
+   "what": "EDS map position (saved scan coordinates)",
+   "check": "K-line vs L-line ratio at the pit (topography parity check)",
+   "found": "off by -1.36 um (y), -4.68 um (x)",
+   "effect": "the pit's L lines drop to 0.67x and K lines to 0.92x at the corrected position"
+  },
+  {
+   "sample": "polymer",
+   "what": "FIRE/AFM field position (saved coordinates)",
+   "check": "FIRE topography vs BSD height (two copies of the surface)",
+   "found": "saved (x, y) offset (9.0, 9.1) um; data place it at (11.9, 5.0) um",
+   "effect": "match NCC 0.63 vs runner-up 0.10"
+  },
+  {
+   "sample": "polymer",
+   "what": "EDS element-map labels",
+   "check": "each map vs line windows of the raw spectral cube (two encodings of one spectrum image)",
+   "found": "every label is one atomic number low: the map named Al is Si (r = 0.948 with Si K-alpha, 0.057 with Al K-alpha); Ne is Na, Xe is Cs, N is O",
+   "effect": "the native files index elements by Z-1 (brass, wire and supplement exports follow it); the polymer export used Z"
+  },
+  {
+   "sample": "wire",
+   "what": "AFM file labelled 60 um",
+   "check": "both AFM exports vs the EDS Nb map and SE, and vs the native HDF5 scans",
+   "found": "its content is the 20 um scan (r = 0.997 with native Region 3 retrace); it is stored in the native file as a 60 um correlated result frame",
+   "effect": "both files register as a 20 um field at (17.6, 17.7) um in the 60 um EDS field (NCC 0.65 / 0.70 vs runner-up 0.39 / 0.45); r if read as 60 um: -0.005"
+  },
+  {
+   "sample": "wire",
+   "what": "nested 20 um field offset (saved)",
+   "check": "AFM vs EDS Nb map",
+   "found": "saved offset (24.2, 37.1) um; data (17.6, 17.7) um",
+   "effect": "used the data's position everywhere"
+  },
+  {
+   "sample": "wire",
+   "what": "unexported data",
+   "check": "native HDF5 walk",
+   "found": "the native file holds a second complete AFM scan of the same 20 um field (1000 lines, plus amplitude, phase, error and X/Y position channels)",
+   "effect": "a scan-vs-rescan repeatability check the exports do not allow"
+  }
+ ],
+ "ledger": {
+  "files": 333,
+  "read": 333,
+  "bytes": 2126352802,
+  "by_kind": {
+   "csv": 5,
+   "fsexp": 6,
+   "ipynb": 3,
+   "json": 133,
+   "md": 11,
+   "npy": 27,
+   "npz": 6,
+   "png": 24,
+   "py": 1,
+   "tif": 111,
+   "txt": 1,
+   "webp": 1,
+   "zip": 4
+  },
+  "exports_checked_against_native": 17,
+  "findings": 0
+ },
+ "note": "Each correction was found by comparing two copies of the same information; none uses outside data."
+}

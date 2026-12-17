@@ -1,0 +1,146 @@
+{
+ "sample": "brass",
+ "pixel_um": {
+  "sem": 0.027868827819824218,
+  "afm": 0.04807377955526531,
+  "eds": 0.4444444444444444
+ },
+ "registration": {
+  "shift_px": [
+   -28.0,
+   82.0
+  ],
+  "shift_um": [
+   -0.7803271789550781,
+   2.2852438812255857
+  ],
+  "r_se_after": 0.15995695625546177,
+  "r_slope_after": 0.28790109795784635,
+  "r_se_provided": 0.008960815324155992,
+  "r_slope_provided": 0.01030341856175978
+ },
+ "afm_noise_nm": 5.420769395291846,
+ "geometry": {
+  "saved_bsd_height_vs_afm_provided_overlay": 0.19619882186974996,
+  "saved_bsd_height_vs_afm_after_registration": 0.9156368920342272,
+  "cross_validated": [
+   {
+    "quadrants_only": {
+     "height_r": 0.613090532396698,
+     "rmse_nm": 22.531273100222354
+    },
+    "saved_scaled": {
+     "height_r": 0.8562630493249926,
+     "rmse_nm": 15.597006798431364
+    },
+    "fused": {
+     "height_r": 0.9021207152386126,
+     "rmse_nm": 13.802812405610196
+    }
+   },
+   {
+    "quadrants_only": {
+     "height_r": 0.5174044359023424,
+     "rmse_nm": 32.504562920418934
+    },
+    "saved_scaled": {
+     "height_r": 0.9559357805393226,
+     "rmse_nm": 15.192770391430061
+    },
+    "fused": {
+     "height_r": 0.94986258211498,
+     "rmse_nm": 16.192791211999182
+    }
+   }
+  ],
+  "fused_residual_nm": 10.821063191697512,
+  "detector_axes": {
+   "r(BSD east-west, AFM d/dx)": -0.33890017989300025,
+   "r(BSD east-west, AFM d/dy)": -0.6085531200069789,
+   "r(BSD north-south, AFM d/dx)": 0.0488172262147403,
+   "r(BSD north-south, AFM d/dy)": 0.08499774993984273
+  }
+ },
+ "eds": {
+  "zn_fraction_K_lines": {
+   "alpha_like_median": 0.21688723448741548,
+   "beta_like_median": 0.31889241188732437,
+   "pixel_sigma_median": 0.02844664784590364
+  },
+  "phase_separation_sigma_per_pixel": 3.5858417467138497,
+  "beta_area_fraction": 0.3708641975308642,
+  "predicted_bsd_contrast_between_phases": 0.0024452163257826045,
+  "note": "K-line ratio Zn/(Cu+Zn) without standards: relative, not calibrated at.%"
+ },
+ "eds_registration": {
+  "saved_coordinates_predict_eds_px": [
+   16.05960712504387,
+   48.54066211891174
+  ],
+  "inclusion_found_at_eds_px": [
+   13.0,
+   38.0
+  ],
+  "offset_eds_px": [
+   -3.0596071250438683,
+   -10.54066211891174
+  ],
+  "offset_um": [
+   -1.3598253889083858,
+   -4.684738719516329
+  ],
+  "inclusion_L_line_drop": 0.6723897316248085,
+  "inclusion_K_line_drop": 0.922692751494894,
+  "inclusion_zn_fraction": 0.21771345355504523,
+  "matrix_zn_fraction": 0.24207486346727353
+ },
+ "features": [
+  {
+   "id": "brass-inclusion-1",
+   "kind": "inclusion/pit",
+   "area_um2": 6.0665815868024255,
+   "centroid_um": [
+    11.416561114371655,
+    6.99340244002239
+   ],
+   "length_um": 10.499247295193394,
+   "depth_afm_nm": 74.77524317800999,
+   "depth_bsd_nm": 56.33914891154198,
+   "eds_window_ratio_vs_mean": {
+    "C Ka": 1.2154915590863953,
+    "O Ka": 0.9639712590822987,
+    "Si Ka": 0.8373779459940842,
+    "S Ka": 0.7900082509730766,
+    "Pb Ma": 0.7846355655712892,
+    "Fe Ka": 0.949446715021889,
+    "Cu La": 0.8023394985294511,
+    "Zn La": 0.8289857391981994,
+    "Cu Ka": 0.9885661738649418,
+    "Zn Ka": 0.9438176289891552
+   },
+   "zn_fraction": 0.24078624078624078,
+   "zn_fraction_matrix": 0.24207486346727353,
+   "zn_sigma": 0.0057785853451529316
+  },
+  {
+   "id": "brass-scratches",
+   "kind": "polishing scratches",
+   "count": 15,
+   "total_length_um": 56.19480262630924,
+   "median_depth_afm_nm": 5.223779055086197,
+   "n_with_afm": 12
+  },
+  {
+   "id": "brass-phases",
+   "kind": "two Cu-Zn phases (EDS)",
+   "zn_fraction_alpha": 0.21688723448741548,
+   "zn_fraction_beta": 0.31889241188732437,
+   "separation_sigma_per_pixel": 3.5858417467138497,
+   "beta_area_fraction_eds_field": 0.3708641975308642,
+   "beta_area_fraction_sem_field": 0.496219,
+   "relief_beta_minus_alpha_nm": -5.41154871461913,
+   "measured_bsd_sum_contrast": 0.004061045230023445,
+   "predicted_bsd_contrast": 0.0024452163257826045
+  }
+ ]
+}

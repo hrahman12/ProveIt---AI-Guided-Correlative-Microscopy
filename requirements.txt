@@ -1,0 +1,12 @@
+numpy
+scipy
+scikit-image
+scikit-learn
+tifffile
+h5py
+matplotlib
+pillow
+jax
+thrml
+networkx
+cairocffi  # banner only

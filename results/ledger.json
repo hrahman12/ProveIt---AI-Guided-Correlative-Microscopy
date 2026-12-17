@@ -1,0 +1,2358 @@
+{
+ "summary": {
+  "files": 333,
+  "read": 333,
+  "bytes": 2126352802,
+  "by_kind": {
+   "csv": 5,
+   "fsexp": 6,
+   "ipynb": 3,
+   "json": 133,
+   "md": 11,
+   "npy": 27,
+   "npz": 6,
+   "png": 24,
+   "py": 1,
+   "tif": 111,
+   "txt": 1,
+   "webp": 1,
+   "zip": 4
+  },
+  "exports_checked_against_native": 17,
+  "findings": 0
+ },
+ "findings": [],
+ "files": [
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/Challenge_Summary.md",
+   "bytes": 4811,
+   "kind": "md",
+   "read": true,
+   "check": "69 lines"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Starter.ipynb",
+   "bytes": 6824,
+   "kind": "ipynb",
+   "read": true,
+   "check": "14 cells (7 code)"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/README.md",
+   "bytes": 2917,
+   "kind": "md",
+   "read": true,
+   "check": "33 lines"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/EDS/eds_Cu_element_map.json",
+   "bytes": 19699,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [90, 90] vs array [90, 90]: ok"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/EDS/eds_Cu_element_map.tif",
+   "bytes": 32720,
+   "kind": "tif",
+   "read": true,
+   "check": "[90, 90] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/EDS/eds_Cu_map_on_sem_grid.json",
+   "bytes": 1110,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/EDS/eds_Cu_map_on_sem_grid.npy",
+   "bytes": 4000128,
+   "kind": "npy",
+   "read": true,
+   "check": "[1000, 1000] float32, sum 62.204"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/EDS/eds_Cu_map_on_sem_grid.tif",
+   "bytes": 4000224,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/EDS/eds_Zn_element_map.json",
+   "bytes": 19699,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [90, 90] vs array [90, 90]: ok"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/EDS/eds_Zn_element_map.tif",
+   "bytes": 32720,
+   "kind": "tif",
+   "read": true,
+   "check": "[90, 90] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/EDS/eds_Zn_map_on_sem_grid.json",
+   "bytes": 1110,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/EDS/eds_Zn_map_on_sem_grid.npy",
+   "bytes": 4000128,
+   "kind": "npy",
+   "read": true,
+   "check": "[1000, 1000] float32, sum 19.412"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/EDS/eds_Zn_map_on_sem_grid.tif",
+   "bytes": 4000224,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/EDS/eds_cumulative_spectrum_counts.npy",
+   "bytes": 16512,
+   "kind": "npy",
+   "read": true,
+   "check": "[2048] float64, sum 5.98001e+07"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/EDS/eds_point_spectrum_counts.json",
+   "bytes": 2100,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/EDS/eds_point_spectrum_counts.npy",
+   "bytes": 32896,
+   "kind": "npy",
+   "read": true,
+   "check": "[4096] float64, sum 376475"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/EDS/eds_point_spectrum_energy_eV.npy",
+   "bytes": 32896,
+   "kind": "npy",
+   "read": true,
+   "check": "[4096] float64, sum 4.19081e+07"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/EDS/eds_spectral_cube_counts.npy",
+   "bytes": 132710528,
+   "kind": "npy",
+   "read": true,
+   "check": "[90, 90, 2048] float64, sum 5.98001e+07"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/EDS/eds_spectral_cube_metadata.json",
+   "bytes": 780169,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/EDS/eds_spectral_energy_eV.npy",
+   "bytes": 16512,
+   "kind": "npy",
+   "read": true,
+   "check": "[2048] float64, sum 2.09572e+07"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_coordinate_overlap_mask.json",
+   "bytes": 1546,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_coordinate_overlap_mask.npy",
+   "bytes": 250128,
+   "kind": "npy",
+   "read": true,
+   "check": "[500, 500] uint8, sum 95634"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_coordinate_overlap_mask.tif",
+   "bytes": 250208,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] uint8, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_height_retrace_acquired.json",
+   "bytes": 68560,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [500, 500] vs array [500, 500]: ok"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_height_retrace_acquired.tif",
+   "bytes": 1000320,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_height_retrace_acquired_feature_aligned_to_sem.json",
+   "bytes": 1067,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_height_retrace_acquired_feature_aligned_to_sem.npy",
+   "bytes": 4000128,
+   "kind": "npy",
+   "read": true,
+   "check": "[1000, 1000] float32, sum nan"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_height_retrace_acquired_feature_aligned_to_sem.tif",
+   "bytes": 4000224,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 371962"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_height_retrace_processed.json",
+   "bytes": 68572,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [500, 500] vs array [500, 500]: ok"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_height_retrace_processed.tif",
+   "bytes": 1000320,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_height_retrace_processed_feature_aligned_to_sem.json",
+   "bytes": 1067,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_height_retrace_processed_feature_aligned_to_sem.npy",
+   "bytes": 4000128,
+   "kind": "npy",
+   "read": true,
+   "check": "[1000, 1000] float32, sum nan"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_height_retrace_processed_feature_aligned_to_sem.tif",
+   "bytes": 4000224,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 371962"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_height_trace_acquired.json",
+   "bytes": 68557,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [500, 500] vs array [500, 500]: ok"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_height_trace_acquired.tif",
+   "bytes": 1000320,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_height_trace_acquired_feature_aligned_to_sem.json",
+   "bytes": 1067,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_height_trace_acquired_feature_aligned_to_sem.npy",
+   "bytes": 4000128,
+   "kind": "npy",
+   "read": true,
+   "check": "[1000, 1000] float32, sum nan"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_height_trace_acquired_feature_aligned_to_sem.tif",
+   "bytes": 4000224,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 371962"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_height_trace_processed.json",
+   "bytes": 68567,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [500, 500] vs array [500, 500]: ok"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_height_trace_processed.tif",
+   "bytes": 1000320,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_height_trace_processed_feature_aligned_to_sem.json",
+   "bytes": 1067,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_height_trace_processed_feature_aligned_to_sem.npy",
+   "bytes": 4000128,
+   "kind": "npy",
+   "read": true,
+   "check": "[1000, 1000] float32, sum nan"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/afm_height_trace_processed_feature_aligned_to_sem.tif",
+   "bytes": 4000224,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 371962"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/bsd_NE.json",
+   "bytes": 182479,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/bsd_NE.tif",
+   "bytes": 4000320,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 2246"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/bsd_NW.json",
+   "bytes": 182480,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/bsd_NW.tif",
+   "bytes": 4000320,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 2246"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/bsd_SE.json",
+   "bytes": 182478,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/bsd_SE.tif",
+   "bytes": 4000320,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 2246"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/bsd_SW.json",
+   "bytes": 182480,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/bsd_SW.tif",
+   "bytes": 4000320,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 2246"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/bsd_coordinate_overlap_mask.json",
+   "bytes": 1548,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/bsd_coordinate_overlap_mask.npy",
+   "bytes": 1000128,
+   "kind": "npy",
+   "read": true,
+   "check": "[1000, 1000] uint8, sum 285144"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/bsd_coordinate_overlap_mask.tif",
+   "bytes": 1000208,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] uint8, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/bsd_height_on_afm_coordinate_grid.json",
+   "bytes": 370,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/bsd_height_on_afm_coordinate_grid.npy",
+   "bytes": 1000128,
+   "kind": "npy",
+   "read": true,
+   "check": "[500, 500] float32, sum nan"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/composition_processed.json",
+   "bytes": 182504,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/composition_processed.tif",
+   "bytes": 4000320,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 2246"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/composition_raw.json",
+   "bytes": 182409,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/composition_raw.tif",
+   "bytes": 4000320,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 1000000"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/experiment_info.json",
+   "bytes": 3039,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/height_shape_from_shading_processed.json",
+   "bytes": 182451,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/height_shape_from_shading_processed.tif",
+   "bytes": 4000320,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 2246"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/height_shape_from_shading_raw.json",
+   "bytes": 182369,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/height_shape_from_shading_raw.tif",
+   "bytes": 4000320,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 1000000"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/sem_secondary_electron.json",
+   "bytes": 35549,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/SEM_BSD_AFM/sem_secondary_electron.tif",
+   "bytes": 4000320,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/metadata/EDS_overview_metadata.json",
+   "bytes": 812,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/metadata/acquisition_metadata_EDS.json",
+   "bytes": 3227,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/metadata/acquisition_metadata_SE_BSD_AFM.json",
+   "bytes": 3235,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/metadata/cross_modal_registration.json",
+   "bytes": 2334,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/metadata/registration_assessment.json",
+   "bytes": 153341,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/native_experiment/Hackathon 5.0.fsexp",
+   "bytes": 102718268,
+   "kind": "fsexp",
+   "read": true,
+   "check": "HDF5, 58 datasets"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/native_experiment/Hackathon 6.0.fsexp",
+   "bytes": 8723911,
+   "kind": "fsexp",
+   "read": true,
+   "check": "HDF5, 10 datasets"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/native_experiment/README.md",
+   "bytes": 490,
+   "kind": "md",
+   "read": true,
+   "check": "9 lines"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/optional_survey/Survey/acquisition_metadata.json",
+   "bytes": 3230,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/optional_survey/Survey/sem_secondary_electron_survey.json",
+   "bytes": 35417,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/optional_survey/Survey/sem_secondary_electron_survey.tif",
+   "bytes": 4000320,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/previews/afm_feature_overlay.png",
+   "bytes": 1220897,
+   "kind": "png",
+   "read": true,
+   "check": "image 920x958"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/previews/afm_retrace.png",
+   "bytes": 157581,
+   "kind": "png",
+   "read": true,
+   "check": "image 820x552"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/previews/afm_trace.png",
+   "bytes": 152373,
+   "kind": "png",
+   "read": true,
+   "check": "image 820x552"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/previews/bsd_NE.png",
+   "bytes": 920839,
+   "kind": "png",
+   "read": true,
+   "check": "image 820x852"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/previews/bsd_NW.png",
+   "bytes": 956973,
+   "kind": "png",
+   "read": true,
+   "check": "image 820x852"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/previews/bsd_SE.png",
+   "bytes": 897806,
+   "kind": "png",
+   "read": true,
+   "check": "image 820x852"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/previews/bsd_SW.png",
+   "bytes": 870129,
+   "kind": "png",
+   "read": true,
+   "check": "image 820x852"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/previews/composition.png",
+   "bytes": 783263,
+   "kind": "png",
+   "read": true,
+   "check": "image 820x852"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/previews/coordinate_overlap_overlay.png",
+   "bytes": 210370,
+   "kind": "png",
+   "read": true,
+   "check": "image 820x852"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/previews/correlated_overlay_all_channels.png",
+   "bytes": 2124028,
+   "kind": "png",
+   "read": true,
+   "check": "image 1076x1598"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/previews/cu_feature_overlay.png",
+   "bytes": 1442167,
+   "kind": "png",
+   "read": true,
+   "check": "image 920x958"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/previews/eds_Cu.png",
+   "bytes": 21243,
+   "kind": "png",
+   "read": true,
+   "check": "image 380x402"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/previews/eds_Zn.png",
+   "bytes": 20820,
+   "kind": "png",
+   "read": true,
+   "check": "image 380x402"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/previews/height_shape_from_shading.png",
+   "bytes": 178588,
+   "kind": "png",
+   "read": true,
+   "check": "image 820x852"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/previews/optional_survey.png",
+   "bytes": 1067083,
+   "kind": "png",
+   "read": true,
+   "check": "image 820x852"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/previews/sem_se.png",
+   "bytes": 901299,
+   "kind": "png",
+   "read": true,
+   "check": "image 820x852"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/data/Brass/previews/zn_feature_overlay.png",
+   "bytes": 1438450,
+   "kind": "png",
+   "read": true,
+   "check": "image 920x958"
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202/FusionScope_Hackathon_Brass_Dataset_20261202/metadata/package_qc.json",
+   "bytes": 2943,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Brass_Dataset_20261202.zip",
+   "bytes": 183334527,
+   "kind": "zip",
+   "read": true,
+   "check": "96 members; 0 unpacked with matching size"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/Challenge_Summary.md",
+   "bytes": 4811,
+   "kind": "md",
+   "read": true,
+   "check": "69 lines"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Starter.ipynb",
+   "bytes": 6824,
+   "kind": "ipynb",
+   "read": true,
+   "check": "14 cells (7 code)"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/README.md",
+   "bytes": 2917,
+   "kind": "md",
+   "read": true,
+   "check": "33 lines"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/afm_topography_retrace.json",
+   "bytes": 32968,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/afm_topography_retrace.tif",
+   "bytes": 1000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/afm_topography_trace.json",
+   "bytes": 33315,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/afm_topography_trace.tif",
+   "bytes": 1000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/broad_area_afm_nominal_overlap_mask.json",
+   "bytes": 1204,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/broad_area_afm_nominal_overlap_mask.npy",
+   "bytes": 1000128,
+   "kind": "npy",
+   "read": true,
+   "check": "[1000, 1000] uint8, sum 417316"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/broad_area_afm_nominal_overlap_mask.tif",
+   "bytes": 1000122,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] uint8, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/bsd_composition_broad.json",
+   "bytes": 86324,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/bsd_composition_broad.tif",
+   "bytes": 4000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/bsd_height_broad.json",
+   "bytes": 86319,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/bsd_height_broad.tif",
+   "bytes": 4000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/bsd_ne_broad.json",
+   "bytes": 86312,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/bsd_ne_broad.tif",
+   "bytes": 4000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/bsd_nw_broad.json",
+   "bytes": 86443,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/bsd_nw_broad.tif",
+   "bytes": 4000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/bsd_se_broad.json",
+   "bytes": 86313,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/bsd_se_broad.tif",
+   "bytes": 4000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/bsd_sw_broad.json",
+   "bytes": 86313,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/bsd_sw_broad.tif",
+   "bytes": 4000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/fire_adhesion_retrace.json",
+   "bytes": 7655,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/fire_adhesion_retrace.tif",
+   "bytes": 1000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/fire_adhesion_trace.json",
+   "bytes": 7648,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/fire_adhesion_trace.tif",
+   "bytes": 1000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/fire_stiffness_retrace.json",
+   "bytes": 7647,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/fire_stiffness_retrace.tif",
+   "bytes": 1000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/fire_stiffness_trace.json",
+   "bytes": 7645,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/fire_stiffness_trace.tif",
+   "bytes": 1000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/sem_se_broad.json",
+   "bytes": 17411,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/broad_area/SEM_BSD_AFM/sem_se_broad.tif",
+   "bytes": 4000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/eds_cumulative_spectrum_counts.json",
+   "bytes": 822,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [2048] vs array [2048]: ok"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/eds_cumulative_spectrum_counts.npy",
+   "bytes": 16512,
+   "kind": "npy",
+   "read": true,
+   "check": "[2048] float64, sum 8.08489e+07"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/eds_inputRate.npy",
+   "bytes": 64928,
+   "kind": "npy",
+   "read": true,
+   "check": "[90, 90] float64, sum 1.70648e+08"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/eds_liveTime.npy",
+   "bytes": 64928,
+   "kind": "npy",
+   "read": true,
+   "check": "[90, 90] float64, sum 4034.45"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/eds_outputRate.npy",
+   "bytes": 64928,
+   "kind": "npy",
+   "read": true,
+   "check": "[90, 90] float64, sum 1.61667e+08"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/eds_realTime.npy",
+   "bytes": 64928,
+   "kind": "npy",
+   "read": true,
+   "check": "[90, 90] float64, sum 4050"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/eds_spectral_cube_counts.json",
+   "bytes": 1509,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/eds_spectral_cube_counts.npy",
+   "bytes": 132710528,
+   "kind": "npy",
+   "read": true,
+   "check": "[90, 90, 2048] float64, sum 8.08489e+07"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/eds_spectral_energy_eV.json",
+   "bytes": 786,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [2048] vs array [2048]: ok"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/eds_spectral_energy_eV.npy",
+   "bytes": 16512,
+   "kind": "npy",
+   "read": true,
+   "check": "[2048] float64, sum 2.09572e+07"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z07_N.json",
+   "bytes": 11027,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z07_N.tif",
+   "bytes": 32534,
+   "kind": "tif",
+   "read": true,
+   "check": "[90, 90] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z10_Ne.json",
+   "bytes": 11048,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z10_Ne.tif",
+   "bytes": 32534,
+   "kind": "tif",
+   "read": true,
+   "check": "[90, 90] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z12_Mg.json",
+   "bytes": 11048,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z12_Mg.tif",
+   "bytes": 32534,
+   "kind": "tif",
+   "read": true,
+   "check": "[90, 90] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z13_Al.json",
+   "bytes": 11048,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z13_Al.tif",
+   "bytes": 32534,
+   "kind": "tif",
+   "read": true,
+   "check": "[90, 90] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z14_Si.json",
+   "bytes": 11049,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z14_Si.tif",
+   "bytes": 32534,
+   "kind": "tif",
+   "read": true,
+   "check": "[90, 90] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z21_Sc.json",
+   "bytes": 11047,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z21_Sc.tif",
+   "bytes": 32534,
+   "kind": "tif",
+   "read": true,
+   "check": "[90, 90] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z26_Fe.json",
+   "bytes": 11048,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z26_Fe.tif",
+   "bytes": 32534,
+   "kind": "tif",
+   "read": true,
+   "check": "[90, 90] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z27_Co.json",
+   "bytes": 11049,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z27_Co.tif",
+   "bytes": 32534,
+   "kind": "tif",
+   "read": true,
+   "check": "[90, 90] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z28_Ni.json",
+   "bytes": 11048,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z28_Ni.tif",
+   "bytes": 32534,
+   "kind": "tif",
+   "read": true,
+   "check": "[90, 90] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z30_Zn.json",
+   "bytes": 11048,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z30_Zn.tif",
+   "bytes": 32534,
+   "kind": "tif",
+   "read": true,
+   "check": "[90, 90] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z45_Rh.json",
+   "bytes": 11048,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z45_Rh.tif",
+   "bytes": 32534,
+   "kind": "tif",
+   "read": true,
+   "check": "[90, 90] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z54_Xe.json",
+   "bytes": 11048,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/EDS/element_map_Z54_Xe.tif",
+   "bytes": 32534,
+   "kind": "tif",
+   "read": true,
+   "check": "[90, 90] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/afm_nominal_overlap_mask.json",
+   "bytes": 1175,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/afm_nominal_overlap_mask.npy",
+   "bytes": 1000128,
+   "kind": "npy",
+   "read": true,
+   "check": "[1000, 1000] uint8, sum 303050"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/afm_nominal_overlap_mask.tif",
+   "bytes": 1000122,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] uint8, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/afm_topography_retrace.json",
+   "bytes": 32260,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/afm_topography_retrace.tif",
+   "bytes": 1000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/afm_topography_retrace_processed.json",
+   "bytes": 32282,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/afm_topography_retrace_processed.tif",
+   "bytes": 1000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/afm_topography_trace.json",
+   "bytes": 32607,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/afm_topography_trace.tif",
+   "bytes": 1000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/afm_topography_trace_processed.json",
+   "bytes": 32628,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/afm_topography_trace_processed.tif",
+   "bytes": 1000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/bsd_composition.json",
+   "bytes": 83885,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/bsd_composition.tif",
+   "bytes": 4000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 4824"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/bsd_height_shape_from_shading.json",
+   "bytes": 83903,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/bsd_height_shape_from_shading.tif",
+   "bytes": 4000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 4824"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/bsd_ne.json",
+   "bytes": 83868,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/bsd_ne.tif",
+   "bytes": 4000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 4824"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/bsd_nw.json",
+   "bytes": 83998,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/bsd_nw.tif",
+   "bytes": 4000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 4824"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/bsd_se.json",
+   "bytes": 83868,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/bsd_se.tif",
+   "bytes": 4000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 4824"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/bsd_sw.json",
+   "bytes": 83867,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/bsd_sw.tif",
+   "bytes": 4000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 4824"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_adhesion_retrace.json",
+   "bytes": 7599,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_adhesion_retrace.tif",
+   "bytes": 1000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_adhesion_trace.json",
+   "bytes": 7591,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_adhesion_trace.tif",
+   "bytes": 1000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_error_retrace.json",
+   "bytes": 32636,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_error_retrace.tif",
+   "bytes": 1000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_error_trace.json",
+   "bytes": 32629,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_error_trace.tif",
+   "bytes": 1000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_nominal_overlap_mask.json",
+   "bytes": 1167,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_nominal_overlap_mask.npy",
+   "bytes": 1000128,
+   "kind": "npy",
+   "read": true,
+   "check": "[1000, 1000] uint8, sum 302500"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_nominal_overlap_mask.tif",
+   "bytes": 1000122,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] uint8, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_stiffness_retrace.json",
+   "bytes": 7648,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_stiffness_retrace.tif",
+   "bytes": 1000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_stiffness_trace.json",
+   "bytes": 7639,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_stiffness_trace.tif",
+   "bytes": 1000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_topography_retrace.json",
+   "bytes": 32539,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_topography_retrace.tif",
+   "bytes": 1000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_topography_retrace_processed.json",
+   "bytes": 32560,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_topography_retrace_processed.tif",
+   "bytes": 1000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_topography_trace.json",
+   "bytes": 32884,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_topography_trace.tif",
+   "bytes": 1000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_topography_trace_processed.json",
+   "bytes": 32906,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/fire_topography_trace_processed.tif",
+   "bytes": 1000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/sem_se_15kV.json",
+   "bytes": 17268,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/sem_se_15kV.tif",
+   "bytes": 4000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/sem_se_7p5kV.json",
+   "bytes": 17188,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/fine_area/SEM_BSD_AFM/sem_se_7p5kV.tif",
+   "bytes": 4000134,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/metadata/experiment_metadata.json",
+   "bytes": 3593,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/metadata/registration_and_limitations.json",
+   "bytes": 7874,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/native_experiment/Hackathon 7.0.fsexp",
+   "bytes": 138395399,
+   "kind": "fsexp",
+   "read": true,
+   "check": "HDF5, 349 datasets"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/native_experiment/README.md",
+   "bytes": 466,
+   "kind": "md",
+   "read": true,
+   "check": "8 lines"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/previews/polymer_broad_area_large_feature_comparison.png",
+   "bytes": 2548509,
+   "kind": "png",
+   "read": true,
+   "check": "image 2720x1530"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/data/Polymer/previews/polymer_fine_area_overview.png",
+   "bytes": 3863056,
+   "kind": "png",
+   "read": true,
+   "check": "image 2400x1280"
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202/FusionScope_Hackathon_Polymer_Dataset_20261202/metadata/package_qc.json",
+   "bytes": 2943,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Polymer_Dataset_20261202.zip",
+   "bytes": 199219422,
+   "kind": "zip",
+   "read": true,
+   "check": "123 members; 0 unpacked with matching size"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/Challenge_Summary.md",
+   "bytes": 4811,
+   "kind": "md",
+   "read": true,
+   "check": "69 lines"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/FusionScope_Hackathon_Starter.ipynb",
+   "bytes": 6824,
+   "kind": "ipynb",
+   "read": true,
+   "check": "14 cells (7 code)"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/README.md",
+   "bytes": 2917,
+   "kind": "md",
+   "read": true,
+   "check": "33 lines"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/afm_phase_retrace_20um_500px.json",
+   "bytes": 856,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [500, 500] vs array [500, 500]: ok; export vs native DataIndex_1: identical (r=1.0000)"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/afm_phase_retrace_20um_500px.tif",
+   "bytes": 811486,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/afm_topography_retrace_20um_500px.json",
+   "bytes": 866,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [500, 500] vs array [500, 500]: ok; export vs native DataIndex_1: identical (r=1.0000)"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/afm_topography_retrace_20um_500px.tif",
+   "bytes": 921124,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/afm_topography_retrace_60um_500px.json",
+   "bytes": 868,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [500, 500] vs array [500, 500]: ok; export vs native DataIndex_0: identical (r=1.0000)"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/afm_topography_retrace_60um_500px.tif",
+   "bytes": 918714,
+   "kind": "tif",
+   "read": true,
+   "check": "[500, 500] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_Al_700um_1000px.json",
+   "bytes": 874,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok; export vs native DataIndex_12: identical (r=1.0000)"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_Al_700um_1000px.tif",
+   "bytes": 1546968,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_C_700um_1000px.json",
+   "bytes": 869,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok; export vs native DataIndex_5: identical (r=1.0000)"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_C_700um_1000px.tif",
+   "bytes": 30106,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_Cu_60um_1000px.json",
+   "bytes": 857,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok; export vs native DataIndex_28: identical (r=1.0000)"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_Cu_60um_1000px.tif",
+   "bytes": 1475808,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_Cu_700um_1000px.json",
+   "bytes": 874,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok; export vs native DataIndex_28: identical (r=1.0000)"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_Cu_700um_1000px.tif",
+   "bytes": 2305458,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_N_700um_1000px.json",
+   "bytes": 869,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok; export vs native DataIndex_6: identical (r=1.0000)"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_N_700um_1000px.tif",
+   "bytes": 8146,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_Nb_60um_1000px.json",
+   "bytes": 857,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok; export vs native DataIndex_40: identical (r=1.0000)"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_Nb_60um_1000px.tif",
+   "bytes": 1952898,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_Nb_700um_1000px.json",
+   "bytes": 874,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok; export vs native DataIndex_40: identical (r=1.0000)"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_Nb_700um_1000px.tif",
+   "bytes": 1313728,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_O_700um_1000px.json",
+   "bytes": 869,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok; export vs native DataIndex_7: identical (r=1.0000)"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_O_700um_1000px.tif",
+   "bytes": 1266370,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_Si_700um_1000px.json",
+   "bytes": 874,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok; export vs native DataIndex_13: identical (r=1.0000)"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_Si_700um_1000px.tif",
+   "bytes": 1844900,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_Sn_60um_1000px.json",
+   "bytes": 857,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok; export vs native DataIndex_49: identical (r=1.0000)"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_Sn_60um_1000px.tif",
+   "bytes": 1176440,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_Sn_700um_1000px.json",
+   "bytes": 874,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok; export vs native DataIndex_49: identical (r=1.0000)"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_Sn_700um_1000px.tif",
+   "bytes": 1278320,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_Ta_60um_1000px.json",
+   "bytes": 857,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok; export vs native DataIndex_72: identical (r=1.0000)"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/eds_Ta_60um_1000px.tif",
+   "bytes": 251654,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/se_60um_4000px.json",
+   "bytes": 836,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [4000, 4000] vs array [4000, 4000]: ok; export vs native DataIndex_0: identical (r=1.0000)"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/se_60um_4000px.tif",
+   "bytes": 44168414,
+   "kind": "tif",
+   "read": true,
+   "check": "[4000, 4000] float32, NaN 0"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/se_700um_1000px.json",
+   "bytes": 858,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok; export vs native DataIndex_0: identical (r=1.0000)"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/AFM_SEM_EDS/se_700um_1000px.tif",
+   "bytes": 2692752,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 70"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/README.md",
+   "bytes": 837,
+   "kind": "md",
+   "read": true,
+   "check": "7 lines"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/metadata/dataset_metadata.json",
+   "bytes": 18017,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/native_experiment/README.md",
+   "bytes": 506,
+   "kind": "md",
+   "read": true,
+   "check": "9 lines"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/native_experiment/SuperConductingWire10.fsexp",
+   "bytes": 215764490,
+   "kind": "fsexp",
+   "read": true,
+   "check": "HDF5, 88 datasets"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/native_experiment/SuperconductingWire11.fsexp",
+   "bytes": 44267718,
+   "kind": "fsexp",
+   "read": true,
+   "check": "HDF5, 20 datasets"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/data/Superconducting_Wire/previews/eds_cross_section_500um_overview.webp",
+   "bytes": 551098,
+   "kind": "webp",
+   "read": true,
+   "check": "image 1104x1065"
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths/Wire_Dataset/metadata/package_qc.json",
+   "bytes": 2943,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "FusionScope_Hackathon_Superconducting_Wire_Dataset_20261202_shortpaths.zip",
+   "bytes": 322972563,
+   "kind": "zip",
+   "read": true,
+   "check": "44 members; 0 unpacked with matching size"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/README.md",
+   "bytes": 1895,
+   "kind": "md",
+   "read": true,
+   "check": "15 lines"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/SHA256SUMS.txt",
+   "bytes": 6166,
+   "kind": "txt",
+   "read": true,
+   "check": "65 lines; SHA-256 verified 65 files, 0 mismatched"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/SuperconductingWire_2026_12_15.fsexp",
+   "bytes": 80246385,
+   "kind": "fsexp",
+   "read": true,
+   "check": "HDF5, 44 datasets"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/load_example.py",
+   "bytes": 447,
+   "kind": "py",
+   "read": true,
+   "check": "10 lines"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/point_spectrum/acquisition_arrays.npz",
+   "bytes": 1216,
+   "kind": "npz",
+   "read": true,
+   "check": "frameNumber [1, 1]; inputRate [1, 1]; liveTime [1, 1]; outputRate [1, 1]; realTime [1, 1]; timeStamp [1, 1]"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/point_spectrum/energy_nominal_eV.npy",
+   "bytes": 32896,
+   "kind": "npy",
+   "read": true,
+   "check": "[4096] int64, sum 4.19328e+07"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/point_spectrum/spectra.json",
+   "bytes": 1468,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/point_spectrum/spectra.npz",
+   "bytes": 7492,
+   "kind": "npz",
+   "read": true,
+   "check": "spectra [1, 1, 4096]"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/point_spectrum/spectrum_preview.png",
+   "bytes": 57011,
+   "kind": "png",
+   "read": true,
+   "check": "image 1400x560"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/point_spectrum/spectrum_sum_pixels.csv",
+   "bytes": 204842,
+   "kind": "csv",
+   "read": true,
+   "check": "4096 rows x 2 cols; sum of pixel spectra vs csv: identical"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/acquisition_arrays.npz",
+   "bytes": 542213,
+   "kind": "npz",
+   "read": true,
+   "check": "CumulativeSpectrum [1024]; frameNumber [400, 400]; inputRate [400, 400]; liveTime [400, 400]; outputRate [400, 400]; realTime [400, 400]; timeStamp [400, 400]"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/energy_nominal_eV.npy",
+   "bytes": 8320,
+   "kind": "npy",
+   "read": true,
+   "check": "[1024] float64, sum 1.04715e+07"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/maps_preview.png",
+   "bytes": 1669353,
+   "kind": "png",
+   "read": true,
+   "check": "image 1560x1170"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/r01_sem_se.json",
+   "bytes": 1526,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [1000, 1000] vs array [1000, 1000]: ok"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/r01_sem_se.tif",
+   "bytes": 2238274,
+   "kind": "tif",
+   "read": true,
+   "check": "[1000, 1000] float32, NaN 0"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/r02_sem_se.json",
+   "bytes": 1510,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [178, 400] vs array [178, 400]: ok"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/r02_sem_se.tif",
+   "bytes": 160498,
+   "kind": "tif",
+   "read": true,
+   "check": "[178, 400] float32, NaN 0"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/r03_eds_Al.json",
+   "bytes": 1312,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [400, 400] vs array [400, 400]: ok"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/r03_eds_Al.tif",
+   "bytes": 307960,
+   "kind": "tif",
+   "read": true,
+   "check": "[400, 400] float32, NaN 0"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/r03_eds_C.json",
+   "bytes": 1310,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [400, 400] vs array [400, 400]: ok"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/r03_eds_C.tif",
+   "bytes": 532658,
+   "kind": "tif",
+   "read": true,
+   "check": "[400, 400] float32, NaN 0"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/r03_eds_Cu.json",
+   "bytes": 1312,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [400, 400] vs array [400, 400]: ok"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/r03_eds_Cu.tif",
+   "bytes": 566331,
+   "kind": "tif",
+   "read": true,
+   "check": "[400, 400] float32, NaN 0"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/r03_eds_Nb.json",
+   "bytes": 1312,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [400, 400] vs array [400, 400]: ok"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/r03_eds_Nb.tif",
+   "bytes": 563741,
+   "kind": "tif",
+   "read": true,
+   "check": "[400, 400] float32, NaN 0"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/r03_eds_O.json",
+   "bytes": 1310,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [400, 400] vs array [400, 400]: ok"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/r03_eds_O.tif",
+   "bytes": 169614,
+   "kind": "tif",
+   "read": true,
+   "check": "[400, 400] float32, NaN 0"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/r03_eds_Si.json",
+   "bytes": 1312,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [400, 400] vs array [400, 400]: ok"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/r03_eds_Si.tif",
+   "bytes": 399750,
+   "kind": "tif",
+   "read": true,
+   "check": "[400, 400] float32, NaN 0"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/r03_eds_Sn.json",
+   "bytes": 1312,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [400, 400] vs array [400, 400]: ok"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/r03_eds_Sn.tif",
+   "bytes": 579593,
+   "kind": "tif",
+   "read": true,
+   "check": "[400, 400] float32, NaN 0"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/r03_eds_Ti.json",
+   "bytes": 1312,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [400, 400] vs array [400, 400]: ok"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/r03_eds_Ti.tif",
+   "bytes": 476125,
+   "kind": "tif",
+   "read": true,
+   "check": "[400, 400] float32, NaN 0"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/spectra.json",
+   "bytes": 5234,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/spectra.npz",
+   "bytes": 17052920,
+   "kind": "npz",
+   "read": true,
+   "check": "spectra [400, 400, 1024]"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/spectrum_instrument_cumulative.csv",
+   "bytes": 51242,
+   "kind": "csv",
+   "read": true,
+   "check": "1024 rows x 2 cols"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/spectrum_preview.png",
+   "bytes": 50851,
+   "kind": "png",
+   "read": true,
+   "check": "image 1400x560"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring1_200um/spectrum_sum_pixels.csv",
+   "bytes": 51242,
+   "kind": "csv",
+   "read": true,
+   "check": "1024 rows x 2 cols; sum of pixel spectra vs csv: identical"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/acquisition_arrays.npz",
+   "bytes": 811540,
+   "kind": "npz",
+   "read": true,
+   "check": "CumulativeSpectrum [2048]; frameNumber [400, 400]; inputRate [400, 400]; liveTime [400, 400]; outputRate [400, 400]; realTime [400, 400]; timeStamp [400, 400]"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/energy_nominal_eV.npy",
+   "bytes": 16512,
+   "kind": "npy",
+   "read": true,
+   "check": "[2048] float64, sum 2.09573e+07"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/maps_preview.png",
+   "bytes": 1424844,
+   "kind": "png",
+   "read": true,
+   "check": "image 1560x1170"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/r04_sem_se.json",
+   "bytes": 1560,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [2000, 2000] vs array [2000, 2000]: ok"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/r04_sem_se.tif",
+   "bytes": 9003574,
+   "kind": "tif",
+   "read": true,
+   "check": "[2000, 2000] float32, NaN 0"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/r05_sem_se.json",
+   "bytes": 1530,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [400, 400] vs array [400, 400]: ok"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/r05_sem_se.tif",
+   "bytes": 360636,
+   "kind": "tif",
+   "read": true,
+   "check": "[400, 400] float32, NaN 0"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/r06_eds_C.json",
+   "bytes": 1330,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [400, 400] vs array [400, 400]: ok"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/r06_eds_C.tif",
+   "bytes": 566160,
+   "kind": "tif",
+   "read": true,
+   "check": "[400, 400] float32, NaN 0"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/r06_eds_Cu.json",
+   "bytes": 1332,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [400, 400] vs array [400, 400]: ok"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/r06_eds_Cu.tif",
+   "bytes": 582402,
+   "kind": "tif",
+   "read": true,
+   "check": "[400, 400] float32, NaN 0"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/r06_eds_Nb.json",
+   "bytes": 1332,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [400, 400] vs array [400, 400]: ok"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/r06_eds_Nb.tif",
+   "bytes": 576597,
+   "kind": "tif",
+   "read": true,
+   "check": "[400, 400] float32, NaN 0"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/r06_eds_O.json",
+   "bytes": 1330,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [400, 400] vs array [400, 400]: ok"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/r06_eds_O.tif",
+   "bytes": 404269,
+   "kind": "tif",
+   "read": true,
+   "check": "[400, 400] float32, NaN 0"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/r06_eds_Si.json",
+   "bytes": 1332,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [400, 400] vs array [400, 400]: ok"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/r06_eds_Si.tif",
+   "bytes": 568031,
+   "kind": "tif",
+   "read": true,
+   "check": "[400, 400] float32, NaN 0"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/r06_eds_Sn.json",
+   "bytes": 1332,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [400, 400] vs array [400, 400]: ok"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/r06_eds_Sn.tif",
+   "bytes": 570261,
+   "kind": "tif",
+   "read": true,
+   "check": "[400, 400] float32, NaN 0"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/r07_sem_se.json",
+   "bytes": 1562,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [2000, 2000] vs array [2000, 2000]: ok"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/r07_sem_se.tif",
+   "bytes": 10018470,
+   "kind": "tif",
+   "read": true,
+   "check": "[2000, 2000] float32, NaN 815"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/spectra.json",
+   "bytes": 5212,
+   "kind": "json",
+   "read": true,
+   "check": ""
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/spectra.npz",
+   "bytes": 56492673,
+   "kind": "npz",
+   "read": true,
+   "check": "spectra [400, 400, 2048]"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/spectrum_instrument_cumulative.csv",
+   "bytes": 102442,
+   "kind": "csv",
+   "read": true,
+   "check": "2048 rows x 2 cols"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/spectrum_preview.png",
+   "bytes": 55991,
+   "kind": "png",
+   "read": true,
+   "check": "image 1400x560"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/ring2_440um/spectrum_sum_pixels.csv",
+   "bytes": 102442,
+   "kind": "csv",
+   "read": true,
+   "check": "2048 rows x 2 cols; sum of pixel spectra vs csv: identical"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/survey/r00_sem_se.json",
+   "bytes": 1160,
+   "kind": "json",
+   "read": true,
+   "check": "sidecar shape [2000, 2000] vs array [2000, 2000]: ok"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215/survey/r00_sem_se.tif",
+   "bytes": 5520205,
+   "kind": "tif",
+   "read": true,
+   "check": "[2000, 2000] float32, NaN 2041284"
+  },
+  {
+   "file": "Wire_EDS_Supplement_20261215.zip",
+   "bytes": 181119581,
+   "kind": "zip",
+   "read": true,
+   "check": "66 members; 0 unpacked with matching size"
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "sample": "wire",
+ "afm_location": {
+  "afm_file_labelled_20um": {
+   "best_fov_um": 20.0,
+   "ncc_with_Nb": 0.6506768745720266,
+   "runner_up": 0.3904590309565319,
+   "top_left_um": [
+    17.58,
+    17.7
+   ],
+   "ncc_with_SE": 0.5335503135974669,
+   "r_if_60um_field": -0.003990360396065342
+  },
+  "afm_file_labelled_60um": {
+   "best_fov_um": 20.0,
+   "ncc_with_Nb": 0.7016603853137104,
+   "runner_up": 0.44504070631077275,
+   "top_left_um": [
+    17.58,
+    17.7
+   ],
+   "ncc_with_SE": 0.5598861279901505,
+   "r_if_60um_field": -0.004926701721482387
+  },
+  "saved_nest_offset_um": [
+   24.188954235661285,
+   37.07819733002337
+  ],
+  "r_between_the_two_afm_files": 0.8893876440429017
+ },
+ "bundles": {
+  "count_complete_or_partial": 22,
+  "filaments_per_bundle_median": 10.5,
+  "bundle_d_eq_um_median": 12.26772953907911,
+  "sn_over_nb_spread_between_bundles": 0.023464286229787298
+ },
+ "filaments": {
+  "count": 263,
+  "d_eq_um_median": 2.561992291365981,
+  "d_eq_um_p10": 1.990044970336808,
+  "d_eq_um_p90": 4.676430789371513,
+  "clusters": 75,
+  "bridged_clusters": 36,
+  "filaments_in_bridged_clusters": 224,
+  "largest_effective_diameter_um": 16.473485668970095,
+  "sn_over_nb_median": 0.17878425477064902,
+  "sn_over_nb_p10": 0.16336227605214174,
+  "sn_over_nb_p90": 0.19316899534830898,
+  "r_sn_over_nb_vs_distance_to_cu": -0.2719146478719519
+ },
+ "flux_quanta_per_filament_at_12T": {
+  "median": 29916.523544593798,
+  "p90": 99689.71162715976
+ },
+ "vortex_spacing_nm_at_12T": 14.111580618399321,
+ "relief": {
+  "filament_minus_matrix_nm": 138.28927148005948,
+  "r_height_vs_Nb": 0.6472534519477255,
+  "afm_phase_filament_minus_matrix_rad": -0.051472681357596084,
+  "afm_phase_noise_rad": 0.09736344067064463,
+  "height_noise_nm": 17.57166899985391
+ },
+ "overview_700um": {
+  "wire_area_mm2": 0.31329767,
+  "wire_eq_diameter_um": 631.5876682752659,
+  "subelement_count": 755,
+  "subelement_area_um2_median": 93.1,
+  "non_cu_fraction": 0.5031413096688526,
+  "cu_fraction": 0.4968586903311474,
+  "Al_inside_wire_mean": 0.006392886930869175,
+  "Al_outside_wire_mean": 0.09156431351572031,
+  "Si_inside_wire_mean": 0.009053011950809174,
+  "Si_outside_wire_mean": 0.4073702336542652,
+  "O_inside_wire_mean": 0.018741511243297388,
+  "O_outside_wire_mean": 0.3288212275031501,
+  "C_inside_wire_mean": 0.00021627910929661564,
+  "C_outside_wire_mean": 0.0025414282992814326,
+  "N_inside_wire_mean": 0.00012626373328944354,
+  "N_outside_wire_mean": 0.0001650732211889306
+ },
+ "filament_table_head": [
+  {
+   "id": 1,
+   "area_um2": 7.070399999999999,
+   "d_eq_um": 3.000385454753355,
+   "cy_um": 2.332851323828921,
+   "cx_um": 1.5175661914460283,
+   "nb": 0.7426139680542102,
+   "sn": 0.1364894644911649,
+   "cu": 0.1092672071782161,
+   "sn_over_nb": 0.1837959833273716,
+   "cluster": 1,
+   "bundle": 1,
+   "dist_to_cu_um": 1.101453585041149
+  },
+  {
+   "id": 2,
+   "area_um2": 1.5515999999999999,
+   "d_eq_um": 1.4055456156279946,
+   "cy_um": 0.38895591647331784,
+   "cx_um": 0.9354988399071925,
+   "nb": 0.7391076964814407,
+   "sn": 0.12407209180170656,
+   "cu": 0.12316021971112599,
+   "sn_over_nb": 0.16786740605240344,
+   "cluster": 1,
+   "bundle": 0,
+   "dist_to_cu_um": 0.49477267507411926
+  },
+  {
+   "id": 3,
+   "area_um2": 3.0527999999999995,
+   "d_eq_um": 1.9715338399752371,
+   "cy_um": 0.6152122641509433,
+   "cx_um": 3.9088443396226413,
+   "nb": 0.7641701993185958,
+   "sn": 0.13107804689196115,
+   "cu": 0.0942468002955464,
+   "sn_over_nb": 0.17152991180347305,
+   "cluster": 2,
+   "bundle": 1,
+   "dist_to_cu_um": 0.8335466393669883
+  },
+  {
+   "id": 4,
+   "area_um2": 7.1712,
+   "d_eq_um": 3.021697440711892,
+   "cy_um": 3.934849397590361,
+   "cx_um": 5.764759036144578,
+   "nb": 0.7472411811764432,
+   "sn": 0.13043012105267335,
+   "cu": 0.11412433683530797,
+   "sn_over_nb": 0.1745488930994495,
+   "cluster": 3,
+   "bundle": 1,
+   "dist_to_cu_um": 1.1462983904725679
+  },
+  {
+   "id": 5,
+   "area_um2": 4.7664,
+   "d_eq_um": 2.463487155644551,
+   "cy_um": 1.3063595166163142,
+   "cx_um": 6.618262839879154,
+   "nb": 0.7391393481010703,
+   "sn": 0.1340841736450148,
+   "cu": 0.11972043651930758,
+   "sn_over_nb": 0.18140581202920894,
+   "cluster": 3,
+   "bundle": 1,
+   "dist_to_cu_um": 0.9895453501482385
+  }
+ ]
+}

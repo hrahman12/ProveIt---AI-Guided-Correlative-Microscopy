@@ -1,0 +1,5 @@
+name = "proveit"
+defaultTargets = ["ProveIt"]
+
+[[lean_lib]]
+name = "ProveIt"

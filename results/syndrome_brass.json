@@ -1,0 +1,12 @@
+{
+ "auc_syndrome_top9": 0.6949864834718376,
+ "auc_slope_control_top9": 0.6910480146752848,
+ "auc_syndrome_top5": 0.7226324783437819,
+ "auc_slope_control_top5": 0.7322631658725762,
+ "rmse_nm_where_syndrome_top10": 18.640246135357863,
+ "rmse_nm_elsewhere": 8.145647198039642,
+ "r_syndrome_vs_error": 0.3587573996584167,
+ "auc_combined_top9": 0.7112036397660818,
+ "auc_combined_top5": 0.7456450416678816,
+ "partial_r_syndrome_given_slope": 0.2783358121383849
+}
