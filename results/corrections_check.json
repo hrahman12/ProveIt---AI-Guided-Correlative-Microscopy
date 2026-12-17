@@ -1,0 +1,360 @@
+{
+  "note": "Before/after numbers for each correction; corrected files are written locally to data/corrected/",
+  "checks": [
+    {
+      "n": 1,
+      "what": "Brass AFM overlay",
+      "metric": "r(package's shape-from-shading height, AFM height)",
+      "package": 0.19619882186974996,
+      "corrected": 0.9156368920342272,
+      "passed": true
+    },
+    {
+      "n": 2,
+      "what": "Brass EDS position",
+      "metric": "|r|(EDS Zn fraction on the SEM grid, BSD composition)",
+      "package": 0.07989299693048879,
+      "corrected": 0.19404443776161917,
+      "passed": true
+    },
+    {
+      "n": 2,
+      "what": "Brass EDS position",
+      "metric": "L-line signal at the pit, relative to the median (the pit absorbs L lines)",
+      "package": 1.0029312322008435,
+      "corrected": 0.6723897316248142,
+      "passed": true
+    },
+    {
+      "n": 3,
+      "what": "Polymer FIRE/AFM position",
+      "metric": "NCC(FIRE topography, BSD height) at the saved vs corrected position",
+      "package": -0.0007739687724727804,
+      "corrected": 0.6327903586542193,
+      "passed": true
+    },
+    {
+      "n": 4,
+      "what": "Polymer EDS labels",
+      "metric": "maps with signal that match the Z+1 line better than their label's line",
+      "package": "0 of 9",
+      "corrected": "9 of 9",
+      "passed": true
+    },
+    {
+      "n": 5,
+      "what": "Wire '60 um' AFM file",
+      "metric": "NCC with the EDS Nb map: read as 60 um vs as the 20 um field",
+      "package": -0.004926701721482383,
+      "corrected": 0.7016603853137092,
+      "passed": true
+    },
+    {
+      "n": 6,
+      "what": "Wire nested 20 um field",
+      "metric": "NCC with the EDS Nb map at the saved vs corrected origin",
+      "package": -0.022023606405113867,
+      "corrected": 0.6506768745720256,
+      "passed": true
+    },
+    {
+      "n": 7,
+      "what": "Wire unexported rescan",
+      "metric": "r(rescan, exported 20 um scan), plane removed (exports alone: no rescan)",
+      "package": NaN,
+      "corrected": 0.9568540633585854,
+      "passed": true
+    }
+  ],
+  "polymer_labels": [
+    {
+      "file": "element_map_Z07_N.tif",
+      "label": "N",
+      "element": "O",
+      "r_label_line": -0.003474230746148025,
+      "r_element_line": 0.678719995256188
+    },
+    {
+      "file": "element_map_Z10_Ne.tif",
+      "label": "Ne",
+      "element": "Na",
+      "r_label_line": -0.003073133932673969,
+      "r_element_line": 0.6063674392363225
+    },
+    {
+      "file": "element_map_Z12_Mg.tif",
+      "label": "Mg",
+      "element": "Al",
+      "r_label_line": -0.04962865928504875,
+      "r_element_line": 0.7607253905247736
+    },
+    {
+      "file": "element_map_Z13_Al.tif",
+      "label": "Al",
+      "element": "Si",
+      "r_label_line": 0.05845518279014892,
+      "r_element_line": 0.9262387757090955
+    },
+    {
+      "file": "element_map_Z14_Si.tif",
+      "label": "Si",
+      "element": "P",
+      "r_label_line": -0.006532172771186768,
+      "r_element_line": 0.7359150303679904
+    },
+    {
+      "file": "element_map_Z21_Sc.tif",
+      "label": "Sc",
+      "element": "Ti",
+      "r_label_line": -0.01417019774540228,
+      "r_element_line": 0.8178760112211002
+    },
+    {
+      "file": "element_map_Z26_Fe.tif",
+      "label": "Fe",
+      "element": "Co",
+      "r_label_line": -0.008579658948381122,
+      "r_element_line": 0.31776203646404005
+    },
+    {
+      "file": "element_map_Z27_Co.tif",
+      "label": "Co",
+      "element": "Ni",
+      "r_label_line": -0.04829997483205332,
+      "r_element_line": 0.1392512093383757
+    },
+    {
+      "file": "element_map_Z28_Ni.tif",
+      "label": "Ni",
+      "element": "Cu",
+      "r_label_line": -0.022157613510791308,
+      "r_element_line": 0.06493173831163723
+    },
+    {
+      "file": "element_map_Z30_Zn.tif",
+      "label": "Zn",
+      "element": "Ga",
+      "r_label_line": 0.006226856090508714,
+      "r_element_line": 0.02460745772797583
+    },
+    {
+      "file": "element_map_Z45_Rh.tif",
+      "label": "Rh",
+      "element": "Pd",
+      "r_label_line": 0.06371522489529284,
+      "r_element_line": 0.7733376789911389
+    },
+    {
+      "file": "element_map_Z54_Xe.tif",
+      "label": "Xe",
+      "element": "Cs",
+      "r_label_line": 0.06763124329086455,
+      "r_element_line": 0.7481935541910456
+    }
+  ],
+  "patches": [
+    {
+      "n": 1,
+      "sample": "brass",
+      "file": "SEM_BSD_AFM/afm_height_*_feature_aligned_to_sem.npy",
+      "field": "AFM-to-SEM overlay",
+      "package_value": "as provided",
+      "corrected_value": "shifted by (-0.78, +2.29) um (y, x)",
+      "evidence": "BSD slopes and SE vs AFM slopes (two copies of the same surface)"
+    },
+    {
+      "n": 2,
+      "sample": "brass",
+      "file": "metadata/cross_modal_registration.json",
+      "field": "eds6_to_sem5.eds_map_extent_um",
+      "package_value": {
+        "x": [
+          508.6000967025757,
+          548.6000967025757
+        ],
+        "y": [
+          -269.59997832775116,
+          -229.59997832775116
+        ]
+      },
+      "corrected_value": {
+        "x": [
+          513.284835422092,
+          553.284835422092
+        ],
+        "y": [
+          -268.24015293884275,
+          -228.24015293884278
+        ]
+      },
+      "evidence": "K-line vs L-line ratio at the pit (topography parity check)"
+    },
+    {
+      "n": 3,
+      "sample": "polymer",
+      "file": "metadata/registration_and_limitations.json",
+      "field": "main_field.afm_region origin",
+      "package_value": {
+        "regionXOrigin": -525.5999073982239,
+        "regionYOrigin": -69.80007630586624
+      },
+      "corrected_value": {
+        "regionXOrigin": -522.6799789237976,
+        "regionYOrigin": -73.86002474188804
+      },
+      "evidence": "FIRE topography vs BSD height (two copies of the surface)"
+    },
+    {
+      "n": 4,
+      "sample": "polymer",
+      "file": "fine_area/EDS/element_map_Z07_N.tif",
+      "field": "element label",
+      "package_value": "N (Z=7)",
+      "corrected_value": "O (Z=8)",
+      "evidence": "r with O Ka window counts 0.679, with N Ka window counts -0.003 (raw spectral cube)"
+    },
+    {
+      "n": 4,
+      "sample": "polymer",
+      "file": "fine_area/EDS/element_map_Z10_Ne.tif",
+      "field": "element label",
+      "package_value": "Ne (Z=10)",
+      "corrected_value": "Na (Z=11)",
+      "evidence": "r with Na Ka window counts 0.606, with Ne Ka window counts -0.003 (raw spectral cube)"
+    },
+    {
+      "n": 4,
+      "sample": "polymer",
+      "file": "fine_area/EDS/element_map_Z12_Mg.tif",
+      "field": "element label",
+      "package_value": "Mg (Z=12)",
+      "corrected_value": "Al (Z=13)",
+      "evidence": "r with Al Ka window counts 0.761, with Mg Ka window counts -0.050 (raw spectral cube)"
+    },
+    {
+      "n": 4,
+      "sample": "polymer",
+      "file": "fine_area/EDS/element_map_Z13_Al.tif",
+      "field": "element label",
+      "package_value": "Al (Z=13)",
+      "corrected_value": "Si (Z=14)",
+      "evidence": "r with Si Ka window counts 0.926, with Al Ka window counts 0.058 (raw spectral cube)"
+    },
+    {
+      "n": 4,
+      "sample": "polymer",
+      "file": "fine_area/EDS/element_map_Z14_Si.tif",
+      "field": "element label",
+      "package_value": "Si (Z=14)",
+      "corrected_value": "P (Z=15)",
+      "evidence": "r with P Ka window counts 0.736, with Si Ka window counts -0.007 (raw spectral cube)"
+    },
+    {
+      "n": 4,
+      "sample": "polymer",
+      "file": "fine_area/EDS/element_map_Z21_Sc.tif",
+      "field": "element label",
+      "package_value": "Sc (Z=21)",
+      "corrected_value": "Ti (Z=22)",
+      "evidence": "r with Ti Ka window counts 0.818, with Sc Ka window counts -0.014 (raw spectral cube)"
+    },
+    {
+      "n": 4,
+      "sample": "polymer",
+      "file": "fine_area/EDS/element_map_Z26_Fe.tif",
+      "field": "element label",
+      "package_value": "Fe (Z=26)",
+      "corrected_value": "Co (Z=27)",
+      "evidence": "r with Co Ka window counts 0.318, with Fe Ka window counts -0.009 (raw spectral cube)"
+    },
+    {
+      "n": 4,
+      "sample": "polymer",
+      "file": "fine_area/EDS/element_map_Z27_Co.tif",
+      "field": "element label",
+      "package_value": "Co (Z=27)",
+      "corrected_value": "Ni (Z=28)",
+      "evidence": "r with Ni Ka window counts 0.139, with Co Ka window counts -0.048 (raw spectral cube)"
+    },
+    {
+      "n": 4,
+      "sample": "polymer",
+      "file": "fine_area/EDS/element_map_Z28_Ni.tif",
+      "field": "element label",
+      "package_value": "Ni (Z=28)",
+      "corrected_value": "Cu (Z=29)",
+      "evidence": "r with Cu Ka window counts 0.065, with Ni Ka window counts -0.022 (raw spectral cube)"
+    },
+    {
+      "n": 4,
+      "sample": "polymer",
+      "file": "fine_area/EDS/element_map_Z30_Zn.tif",
+      "field": "element label",
+      "package_value": "Zn (Z=30)",
+      "corrected_value": "Ga (Z=31)",
+      "evidence": "r with Ga Ka window counts 0.025, with Zn Ka window counts 0.006 (raw spectral cube)"
+    },
+    {
+      "n": 4,
+      "sample": "polymer",
+      "file": "fine_area/EDS/element_map_Z45_Rh.tif",
+      "field": "element label",
+      "package_value": "Rh (Z=45)",
+      "corrected_value": "Pd (Z=46)",
+      "evidence": "r with Pd La window counts 0.773, with Rh La window counts 0.064 (raw spectral cube)"
+    },
+    {
+      "n": 4,
+      "sample": "polymer",
+      "file": "fine_area/EDS/element_map_Z54_Xe.tif",
+      "field": "element label",
+      "package_value": "Xe (Z=54)",
+      "corrected_value": "Cs (Z=55)",
+      "evidence": "r with Cs La window counts 0.748, with Xe La window counts 0.068 (raw spectral cube)"
+    },
+    {
+      "n": 5,
+      "sample": "wire",
+      "file": "metadata/dataset_metadata.json",
+      "field": "afm_topography_retrace_60um_500px.tif field",
+      "package_value": {
+        "scan_width_um": 60,
+        "scan_height_um": 60,
+        "region_origin_x_um": -34.75765974074602,
+        "region_origin_y_um": -66.80881318449974
+      },
+      "corrected_value": {
+        "scan_width_um": 20,
+        "scan_height_um": 20,
+        "region_origin_x_um": -17.177659740746023,
+        "region_origin_y_um": -49.10881318449974
+      },
+      "evidence": "both AFM exports vs the EDS Nb map and SE, and vs the native HDF5 scans"
+    },
+    {
+      "n": 6,
+      "sample": "wire",
+      "file": "metadata/dataset_metadata.json",
+      "field": "afm_topography_retrace_20um_500px.tif origin",
+      "package_value": {
+        "region_origin_x_um": -10.568705505084736,
+        "region_origin_y_um": -29.73061585447637
+      },
+      "corrected_value": {
+        "region_origin_x_um": -17.177659740746023,
+        "region_origin_y_um": -49.10881318449974
+      },
+      "evidence": "AFM vs EDS Nb map"
+    },
+    {
+      "n": 7,
+      "sample": "wire",
+      "file": "native_experiment/SuperConductingWire10.fsexp",
+      "field": "PipelineData/2_Region_2 (not exported)",
+      "package_value": "not in the export",
+      "corrected_value": "data/corrected/wire/afm_topography_retrace_20um_1000px_rescan.npy",
+      "evidence": "region 'Auto-Saved Scan', 20 um at (-10.57, -29.73) um, the same origin and size as the exported 20 um scan"
+    }
+  ],
+  "all_passed": true
+}

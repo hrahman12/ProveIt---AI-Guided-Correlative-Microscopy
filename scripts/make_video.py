@@ -103,7 +103,7 @@ SCENES = [
     ("s08", 11, dict(kicker="ERROR CORRECTION, LITERALLY", title="Seven errors in the challenge package itself", image="fig_package.png", img_box=(0, 210, 1700, 560),
                      lines=["Brass AFM overlay off 2.4 µm (r 0.20 → 0.92)  ·  brass EDS position off 4.9 µm",
                             "Polymer EDS labels one element low  ·  the wire's '60 µm' AFM is the 20 µm scan",
-                            "All 333 files read and cross-checked, including the native HDF5 experiments"])),
+                            "All 333 files read  ·  a script applies all seven fixes and re-checks each one"])),
     ("s09", 12, dict(kicker="HONEST LIMITS", title="What this does not show",
                      big=[("Fast scans are simulated from real data: no creep, re-engagement or charging.", 38, FG, False),
                           ("One field per sample. Polymer and wire transfer: 2× and 5×.", 38, FG, False),

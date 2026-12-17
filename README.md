@@ -123,9 +123,9 @@ Each of these was found by comparing two copies of the same information. None us
 |---|---|---|
 | Brass | Provided AFM overlay off by 2.4 µm | BSD height vs AFM: r = 0.20 → **0.92** after correction |
 | Brass | Saved EDS position off by 4.9 µm | K/L-line parity at the pit |
-| Polymer | **Every EDS element label is one atomic number low** ("Al" is Si, "Ne" is Na, "Xe" is Cs) | Map vs raw spectral cube: r = 0.95 with Si Kα, 0.06 with Al Kα. The native files index elements by Z − 1, and only this export used Z |
+| Polymer | **Every EDS element label is one atomic number low** ("Al" is Si, "Ne" is Na, "Xe" is Cs) | Map vs raw spectral cube: r = 0.93 with Si Kα, 0.06 with Al Kα. The native files index elements by Z − 1, and only this export used Z |
 | Polymer | Saved FIRE/AFM position off by several µm | FIRE topography vs BSD height, NCC 0.63 vs runner-up 0.10 |
-| Wire | The "60 µm" AFM file is the 20 µm scan | r = 0.997 with the native 20 µm scan; both files register as a 20 µm field |
+| Wire | The "60 µm" AFM file is the 20 µm scan | With a plane removed, it matches the native 20 µm scan at r = 1.000; both files register as a 20 µm field |
 | Wire | Saved 20 µm nest offset wrong by ~20 µm | AFM vs EDS Nb map |
 | Wire | A second, 1000-line scan of the same field was never exported | Native HDF5 walk: a free scan-vs-rescan check |
 
@@ -134,6 +134,23 @@ Each of these was found by comparing two copies of the same information. None us
 - 65 SHA-256 sums verified.
 - 17 exports identical, value for value, to the native datasets they cite.
 - 3 summed spectra identical to their cubes.
+
+### 🔧 Fixed, not just found
+
+`python scripts/apply_corrections.py` applies all seven corrections to your local copy of the package and leaves the package itself untouched. It writes corrected metadata, the re-aligned brass AFM, the relabelled polymer maps and the exported wire rescan to `data/corrected/`. Then it re-measures every check twice, once with the package's metadata and once with the corrected metadata, and fails if any fix does not improve its check ([results/corrections_check.json](results/corrections_check.json)):
+
+| # | Correction | Check | Package | Corrected |
+|---|---|---|---|---|
+| 1 | Brass AFM overlay shifted by (−0.78, +2.29) µm (y, x) | r(saved BSD height, AFM height) | 0.20 | **0.92** |
+| 2 | Brass EDS extent moved by (+1.36, +4.68) µm (y, x) | L-line signal at the pit, vs median (the pit absorbs L lines) | 1.00 | **0.67** |
+| | | \|r\|(EDS Zn fraction, BSD composition), an independent check | 0.08 | **0.19** |
+| 3 | Polymer FIRE/AFM origin moved to the data's position | NCC(FIRE topography, BSD height) | 0.00 | **0.63** |
+| 4 | Polymer EDS maps relabelled Z → Z + 1 | maps with clear signal that follow their label's line | 0 of 9 | **9 of 9 follow Z + 1** |
+| 5 | Wire "60 µm" AFM file described as the 20 µm field | NCC with the EDS Nb map | 0.00 | **0.70** |
+| 6 | Wire 20 µm field origin corrected | NCC with the EDS Nb map | −0.02 | **0.65** |
+| 7 | Wire 1000-line rescan exported from the native file | r(rescan, exported 20 µm scan), plane removed | not exported | **0.96** |
+
+All 12 polymer maps follow the Z + 1 line better than their label's line, 9 of them clearly (r ≥ 0.3, counts in each line's window): the map labelled "Al" correlates with Si Kα at r = 0.93 and with Al Kα at r = 0.06. The corrected files stay local, like the package; each corrected JSON carries a `proveit_correction` note.
 
 ## 🔁 Transfer (task 4)
 
@@ -181,6 +198,7 @@ leanscope/      registration, geometry, X-ray lines, per-sample pipelines, evide
                 AFM erasure decoding with reservoir stages, the file ledger, the bridge to Lean
 lean/ProveIt/   Kernel (verdicts), Codes (parity, repetition, guard band, ARQ), Certify (speed-ups), Data (generated)
 experiments/    every run behind every number and figure
+scripts/        pipeline runner, package corrections, banner and video
 results/        derived numbers only (JSON); no raw data
 assets/         figures and banner, all drawn from the real data
 ```

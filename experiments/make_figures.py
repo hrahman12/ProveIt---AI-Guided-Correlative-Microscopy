@@ -178,10 +178,10 @@ def fig_certs():
 
 # ------------------------------------------------------------------------------------------------ 5. package corrections
 def fig_package():
-    import sys
-    sys.path.insert(0, f"{ROOT}/work/ec")
-    rows = [("N", 0.735, -0.005, "O"), ("Ne", 0.696, -0.005, "Na"), ("Mg", 0.857, -0.053, "Al"), ("Al", 0.948, 0.057, "Si"),
-            ("Si", 0.857, -0.010, "P"), ("Sc", 0.923, -0.010, "Ti"), ("Rh", 0.866, 0.009, "Pd"), ("Xe", 0.838, 0.005, "Cs")]
+    # polymer label check, as measured by scripts/apply_corrections.py: maps with a clear signal (|r| >= 0.3)
+    labels = json.load(open(RES + "corrections_check.json"))["polymer_labels"]
+    rows = [(r["label"], r["r_element_line"], r["r_label_line"], r["element"]) for r in labels
+            if max(abs(r["r_element_line"]), abs(r["r_label_line"])) >= 0.3]
     b = json.load(open(RES + "brass.json"))
     fig, axs = plt.subplots(1, 2, figsize=(13.5, 4.6), gridspec_kw=dict(width_ratios=[1.6, 1]))
     ax = axs[0]
@@ -189,8 +189,8 @@ def fig_package():
     ax.bar(x - 0.2, [r[2] for r in rows], 0.38, color=MUTE, label="line of the labelled element")
     ax.bar(x + 0.2, [r[1] for r in rows], 0.38, color=ORANGE, label="line of the next element (Z+1)")
     ax.set_xticks(x); ax.set_xticklabels(["'%s' → %s" % (r[0], r[3]) for r in rows])
-    ax.set_ylabel("r with the raw spectral cube"); ax.legend(loc="upper left")
-    ax.set_title("Polymer EDS maps: every label is one element low", loc="left")
+    ax.set_ylabel("r with line-window counts of the raw cube"); ax.legend(loc="upper left")
+    ax.set_title("Polymer EDS maps: every label is one element low (%d of %d maps with signal)" % (len(rows), len(labels)), loc="left")
     ax = axs[1]
     vals = [b["geometry"]["saved_bsd_height_vs_afm_provided_overlay"], b["geometry"]["saved_bsd_height_vs_afm_after_registration"]]
     ax.bar([0, 1], vals, color=[MUTE, ORANGE], width=0.55)

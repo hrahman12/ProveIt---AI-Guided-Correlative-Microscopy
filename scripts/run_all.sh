@@ -9,6 +9,7 @@ python3 experiments/run_wire.py                 # wire: AFM location, filaments,
 python3 experiments/run_wire_sup.py             # wire EDS supplement cubes
 python3 experiments/run_poly.py                 # polymer: placement, domains, mechanics
 python3 experiments/run_evidence.py             # z-scores against measured noise floors
+python3 scripts/apply_corrections.py            # apply the seven package corrections locally, re-check each one
 python3 experiments/prep_eds_brass.py
 python3 experiments/run_eds_brass.py            # EDS: 1/R dwell, exact binomial thinning
 python3 experiments/run_eds_harq.py             # detect, then repeat
