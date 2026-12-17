@@ -89,8 +89,9 @@ def fig_eds():
     rgb[err & E["flags"]] = np.array([0.99, 0.65, 0.15])
     rgb[err & ~E["flags"]] = np.array([0.87, 0.29, 0.41])
     ax.imshow(rgb, interpolation="nearest"); clean(ax)
-    caught = (err & E["flags"]).sum() / max(err.sum(), 1)
-    ax.set_title("Self-check: flagged (purple), caught errors\n(orange), silent errors (pink): %.0f%% caught" % (100 * caught), loc="left", fontsize=11)
+    H = json.load(open(RES + "eds_harq_brass.json"))["syndrome_flags"]["30"]       # mean over runs, as quoted in the text
+    ax.set_title("Self-check flags %.0f%% of pixels (purple),\ncatching %.1f%% of errors (orange)" % (100 * H["flagged"], 100 * H["caught"]),
+                 loc="left", fontsize=11)
     Rs = R["R"]
     ax = fig.add_subplot(gs[1, :2])
     for name, col, lbl in (("standard per-pixel", MUTE, "standard per-pixel"), ("smoothed 1 px (analyst)", TEAL, "smoothed (analyst)"),

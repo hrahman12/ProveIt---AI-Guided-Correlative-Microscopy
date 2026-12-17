@@ -108,9 +108,9 @@ Lean certifies the plan up to **10×** ([results](results/task3_request.json)). 
 **How it's scored:** on the withheld lines, against the retrace aligned for the scan lag. The lag is measured on kept lines only.
 
 **Results:**
-- 30× fewer lines is 33 s instead of 16.7 min.
+- 30× fewer lines (17 of 500) is 34 s instead of 16.7 min.
 - The pit's depth stays inside the instrument's own spread: 10 nm error vs 12 nm.
-- Interpolation alone breaks down: 22 nm error at 30×, 41 nm at 50× (decoder: 16 nm).
+- Interpolation alone breaks down: 22 nm error at 30×, 41 nm at 50× (decoder: 15.5 nm).
 - **Reservoir computing, honestly:** on these surfaces, scan-order memory adds nothing measurable over the physics stage (±0.1 nm in height per pixel, with the memoryless readout as the ablation). The redundancy in the instrument does the work, not the reservoir.
 
 ## 🧾 Errors in the package itself

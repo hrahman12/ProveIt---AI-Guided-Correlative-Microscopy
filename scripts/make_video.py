@@ -91,11 +91,11 @@ SCENES = [
                           ("Python measures. Lean decides every verdict and every speed-up.", 40, FG, True)])),
     ("s05", 16, dict(kicker="EDS ON BRASS", title="1/30 of the dwell: same phases, same compositions", image="fig_eds.png", img_box=(0, 200, 1700, 690),
                      lines=["! Exact: Poisson counts thinned to 1/30, scored on the other 29/30 (independent)",
-                            "Zn fraction 0.3367 ± 0.0021 and 0.4008 ± 0.0025 vs 0.3378 and 0.4007 at full dwell",
-                            "The decoder flags 98.9% of its own mistakes  ·  runs on THRML p-bits (99.7% same map)"])),
+                            "Zn fraction 0.3367 ± 0.0021 and 0.4008 ± 0.0025 vs 0.3378 and 0.4007 from the other 29/30",
+                            "Self-check flags 57% of pixels, holding 98.9% of its mistakes  ·  THRML p-bits: 99.7% same map"])),
     ("s06", 16, dict(kicker="AFM ON BRASS", title="1 line in 30: the pit's depth comes back", image="fig_afm.png", img_box=(0, 200, 1700, 690),
-                     lines=["! 17 lines instead of 500: 33 seconds instead of 16.7 minutes",
-                            "Pit depth within 10 nm of the full scan, inside its own 12 nm trace/retrace spread",
+                     lines=["! 17 lines instead of 500: 34 seconds instead of 16.7 minutes",
+                            "Pit depth off by 10.1 nm, inside the scan's own 12.3 nm trace/retrace spread",
                             "Pixel-exact height needs ~2×; reservoir computing adds nothing measurable here"])),
     ("s07", 13, dict(kicker="CERTIFIED", title="What Lean signs off", image="fig_certificates.png", img_box=(0, 200, 1700, 740),
                      lines=["100× EDS composition and phase identity  ·  30× AFM pit depth  ·  10× task-3 measurement plan",
@@ -115,9 +115,14 @@ SCENES = [
 ]
 
 
-def build(only=None):
+def build(only=None, scenes=None):
+    """only="frames": draw the stills only. scenes: names to draw and encode again; the other scenes reuse their
+    encoded files from the last full build."""
     files = []
     for name, dur, kw in SCENES:
+        if scenes and name not in scenes:
+            files.append(OUT / (name + ".mp4"))
+            continue
         p = frame(name, **kw)
         if only:
             continue
@@ -137,4 +142,8 @@ def build(only=None):
 
 
 if __name__ == "__main__":
-    build(only="frames" if len(sys.argv) > 1 else None)
+    args = sys.argv[1:]
+    if args and args[0] == "--scenes":
+        build(scenes=set(args[1].split(",")))
+    else:
+        build(only="frames" if args else None)
