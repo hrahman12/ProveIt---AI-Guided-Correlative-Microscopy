@@ -12,7 +12,7 @@
 [![License](https://img.shields.io/badge/license-MIT-8C2981?style=flat-square&labelColor=1F1640)](LICENSE)
 
 [![Watch the 2-minute video](https://img.shields.io/badge/▶_Watch-2--minute_video-DE4968?style=for-the-badge&labelColor=1F1640)](docs/ProveIt_2min.mp4)
-[![Read the write-up](https://img.shields.io/badge/📄_Read-2--page_write--up-8C2981?style=for-the-badge&labelColor=1F1640)](docs/ProveIt_writeup.pdf)
+[![Read the write-up](https://img.shields.io/badge/📄_Read-the_write--up-8C2981?style=for-the-badge&labelColor=1F1640)](docs/ProveIt_writeup.pdf)
 
 </div>
 

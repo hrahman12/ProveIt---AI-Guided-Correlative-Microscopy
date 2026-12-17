@@ -20,3 +20,4 @@ python3 -m leanscope.to_lean                    # Lean decides verdicts and spee
 python3 experiments/make_maps.py && python3 experiments/make_figures.py
 python3 experiments/run_thrml_check.py          # the Ising decode on THRML vs NumPy
 python3 scripts/make_banner.py
+python3 scripts/make_video.py                  # the 2-minute video from the figures
